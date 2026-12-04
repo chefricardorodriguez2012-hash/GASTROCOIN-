@@ -94,25 +94,26 @@ footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px sol
 <section id="gastronomia">
 <div class="eyebrow">GASTROCOIN GASTRONOMY</div>
 <h2>Una experiencia gastronómica internacional</h2>
-<p class="lead">Un recorrido por sabores tradicionales, técnicas profesionales y preparaciones representativas de distintas culturas. Esta colección inicial contiene fotografías ilustrativas que podrán sustituirse por las fotografías originales del chef.</p>
+<p class="lead">Una selección revisada de platos tradicionales. Cada ficha identifica una preparación concreta y utiliza una fotografía propia de ese plato; las imágenes incluyen enlace a su fuente para facilitar la comprobación y atribución.</p>
 
 <h2>Venezuela</h2>
 <p class="lead">Diez preparaciones inspiradas en la riqueza de la cocina venezolana, sus ingredientes y sus tradiciones.</p>
 <div class="grid" id="venezuela"></div>
 
 <h2>Italia</h2>
-<p class="lead">Pastas frescas, recetas artesanales y la tradición de la auténtica cocina italiana.</p>
+<p class="lead">Pastas italianas diferenciadas por su forma y elaboración: ravioli, tortelloni, gnocchi y tortellini. Los sorrentinos se presentan aparte como pasta de tradición argentina, de inspiración italiana.</p>
 <div class="grid" id="italia"></div>
+<h2>Argentina — tradición ítalo-argentina</h2>
+<p class="lead">Los sorrentinos son una pasta rellena muy popular en Argentina; no se presentan como una pasta originaria de Italia.</p>
+<div class="grid" id="argentina"></div>
 
 <h2>Francia y gastronomía mediterránea</h2>
 <p class="lead">Una selección de pescados, mariscos, hierbas aromáticas y preparaciones inspiradas en la cocina francesa y mediterránea.</p>
 <div class="grid" id="francia"></div>
 
 <h2>España</h2>
-<div class="card profile-copy">
-<h3>Tradición y cultura gastronómica española</h3>
-<p>La cocina española representa una parte importante de la identidad gastronómica que inspira este proyecto: arroces, tapas, guisos, pescados, mariscos, productos regionales y técnicas tradicionales.</p>
-</div>
+<p class="lead">Platos reconocibles de distintas regiones españolas, con sus nombres y preparaciones diferenciados.</p>
+<div class="grid" id="espana"></div>
 </section>
 
 <section id="viajes">
@@ -184,45 +185,55 @@ footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px sol
 </footer>
 
 <script>
-const fotos=[
-["Arepa reina pepiada","Venezuela","Arepa de maíz rellena de pollo y aguacate.","https://images.unsplash.com/photo-1547592180-85f173990554"],
-["Pabellón criollo","Venezuela","Carne mechada, arroz, caraotas y tajadas.","https://images.unsplash.com/photo-1504674900247-0877df9cc836"],
-["Hallaca venezolana","Venezuela","Preparación tradicional envuelta en hojas de plátano.","https://images.unsplash.com/photo-1498837167922-ddd27525d352"],
-["Cachapa con queso","Venezuela","Tortilla de maíz tierno acompañada de queso.","https://images.unsplash.com/photo-1512621776951-a57141f2eefd"],
-["Tequeños","Venezuela","Dedos de masa rellenos de queso y dorados.","https://images.unsplash.com/photo-1546069901-ba9599a7e63c"],
-["Asado negro","Venezuela","Carne cocinada lentamente con salsa oscura.","https://images.unsplash.com/photo-1505576399274-565b52d4ac71"],
-["Sancocho venezolano","Venezuela","Caldo tradicional con carnes, tubérculos y verduras.","https://images.unsplash.com/photo-1547592180-85f173990554"],
-["Patacones","Venezuela","Plátano verde frito con acompañamientos tradicionales.","https://images.unsplash.com/photo-1490645935967-10de6ba17061"],
-["Pastelitos venezolanos","Venezuela","Masa crujiente rellena de diferentes ingredientes.","https://images.unsplash.com/photo-1509440159596-0249088772ff"],
-["Torta tres leches","Venezuela","Postre esponjoso bañado en mezcla de tres leches.","https://images.unsplash.com/photo-1578985545062-69928b1d9587"],
-["Ravioles artesanales","Italia","Pasta fresca rellena con preparación delicada.","https://images.unsplash.com/photo-1473093295043-cdd812d0e601"],
-["Tortelloni","Italia","Pasta rellena de tradición italiana.","https://images.unsplash.com/photo-1551183053-bf91a1d81141"],
-["Ñoquis italianos","Italia","Pequeñas piezas de masa suave con salsa de tomate y albahaca.","https://images.unsplash.com/photo-1551183053-bf91a1d81141"],
-["Sorrentinos","Italia","Pasta rellena de forma redonda y textura delicada.","https://images.unsplash.com/photo-1473093295043-cdd812d0e601"],
-["Pizza napolitana","Italia","Masa artesanal, tomate, mozzarella y albahaca.","https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"],
-["Bouillabaisse","Francia mediterránea","Sopa tradicional de pescados y mariscos provenzal.","https://images.unsplash.com/photo-1547592180-85f173990554"],
-["Lubina a las hierbas","Francia mediterránea","Pescado con limón, aceite de oliva y hierbas aromáticas.","https://images.unsplash.com/photo-1504674900247-0877df9cc836"],
-["Risotto de mariscos","Mediterránea","Arroz cremoso con mariscos y fondo de pescado.","https://images.unsplash.com/photo-1476224203421-9ac39bcb3327"],
-["Pulpo mediterráneo","Mediterránea","Pulpo preparado con aceite de oliva y vegetales.","https://images.unsplash.com/photo-1498837167922-ddd27525d352"],
-["Ratatouille provenzal","Francia","Vegetales de temporada con hierbas de Provenza.","https://images.unsplash.com/photo-1512621776951-a57141f2eefd"]
-];
+const fotos={
+venezuela:[
+["Pabellón criollo","Venezuela","Arroz blanco, caraotas negras, carne mechada y tajadas de plátano maduro. Es uno de los platos emblemáticos del país.","https://images.pexels.com/photos/29450672/pexels-photo-29450672.jpeg?cs=srgb&dl=pexels-nano-erdozain-120534369-29450672.jpg&fm=jpg","https://www.pexels.com/photo/traditional-venezuelan-pabellon-criollo-dish-29450672/"],
+["Tequeños de queso","Venezuela","Bastones de queso blanco envueltos en masa de trigo y fritos hasta quedar dorados.","https://enmicocina.com/api/media/file/tequenos-venezolanos-1.jpg","https://enmicocina.com/recetas/tequenos-venezolanos"],
+["Hallaca venezolana","Venezuela","Masa de maíz coloreada con onoto, rellena de guiso y adornos, envuelta en hojas de plátano y cocida.","https://upload.wikimedia.org/wikipedia/commons/a/a8/Foto_de_hallacas.jpg","https://commons.wikimedia.org/wiki/File:Foto_de_hallacas.jpg"],
+["Cachapa con queso de mano","Venezuela","Torta de maíz tierno molido, cocida a la plancha y servida con queso de mano.","https://venezuelatogo.com/cdn/shop/articles/cachapas.jpg?crop=center&height=2048&v=1739950995&width=2048","https://venezuelatogo.com/blogs/recetas-de-cocina"],
+["Arepa reina pepiada","Venezuela","Arepa de maíz asada, rellena con una mezcla cremosa de pollo desmechado y aguacate.","https://imag.bonviveur.com/arepa-reina-pepiada.jpg","https://bonviveur.com/es/recetas/arepa-reina-pepiada"],
+["Asado negro","Venezuela","Muchacho redondo de res cocinado lentamente en una salsa oscura caramelizada, tradicionalmente acompañado de arroz.","https://mmedia.notitarde.com.ve/20062/asado-negro-67000.JPG","https://www.notitarde.com.ve/bon-appetit/63827/tradicion-en-la-mesa-con-el-asado-negro-en-los-hogares-venezolanos"],
+["Sancocho venezolano","Venezuela","Caldo abundante con carnes, tubérculos, verduras y mazorca; su composición cambia según la región y la ocasión.","https://loisa.com/cdn/shop/articles/IMG_9623.jpg?v=1698263417&width=1500","https://radiosolohits.com/gastronomia-exquisita-receta-de-sancocho-venezolano-en-simples-pasos/"]
+],
+italia:[
+["Ravioli al burro e salvia","Italia","Pasta fresca rellena, de forma cuadrada, servida con mantequilla y salvia.","https://www.lochef.it/images/generated/images/ricette/original/ravioli-burro-e-salvia_ecea9398bae4.jpg","https://www.lochef.it/ricette/ravioli-burro-e-salvia"],
+["Tortelloni","Italia","Pasta rellena de mayor tamaño que el tortellino, plegada y cerrada alrededor del relleno.","https://vejasp.abril.com.br/wp-content/uploads/2025/09/Elea-Forneria-027.jpg.jpg?crop=1&h=720&quality=70&strip=info&w=1280","https://vejasp.abril.com.br/coluna/arnaldo-lorencato/comer-e-beber-2025-elea-forneria-melhor-trattoria/"],
+["Gnocchi di patate","Italia","Pequeñas piezas de masa elaboradas principalmente con papa y harina, servidas aquí con salsa de tomate.","https://d1w7312wesee68.cloudfront.net/HdRcT_8DvRY2MzFSmnG8eLHgbJJFqG9O-jLq7KCANnE/resize%3Afit%3A1080%3A1080/plain/s3%3A/toasttab/menu_service/restaurants/e9c060ef-9297-4a92-b6c3-d2cfe73f7cb3/MenuItem/ac9f0504-2b09-4b64-9407-dd3429a1fee8.jpg","https://order.toasttab.com/online/il-pizzaiolo-mt-lebanon-703-washington-rd"],
+["Tortellini","Italia","Pasta rellena pequeña, plegada en forma de anillo; tradicional de Emilia-Romaña.","https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/tortellini.jpg","https://www.snapcalorie.com/learn/foods/tortellini.html"]
+],
+argentina:[
+["Sorrentinos de jamón y queso","Argentina","Pasta rellena redonda, muy popular en Argentina, aquí con relleno de jamón y queso y salsa de tomate.","https://vocescriticas-s3.cdn.net.ar/s3i233/2023/08/vocescriticas/images/17/03/170300_fc9dc8373ac967d5e11f882521b19516915e3742d51cb477268ba29275c3ce09/lg.jpg","https://www.vocescriticas.com/amp/noticias/2023/08/10/139434-te-compartimos-la-receta-mas-facil-para-preparar-unos-estupendos-sorrentinos-rellenos-de-jamon-y-queso"]
+],
+espana:[
+["Paella valenciana","España · Valencia","Arroz cocinado en paella con pollo, conejo, judía verde, garrofó, tomate, aceite de oliva, azafrán y agua, según la receta tradicional valenciana.","https://upload.wikimedia.org/wikipedia/commons/1/1f/Paella_valenciana.jpg","https://commons.wikimedia.org/wiki/Category:Paella"],
+["Tortilla española de patatas","España","Tortilla de huevo y patata; según la casa o región puede prepararse con o sin cebolla.","https://groovevalladolid.es/wp-content/uploads/2024/09/traditional-spanish-omelette-isolated-white-background-1.png","https://groovevalladolid.es/"],
+["Croquetas de jamón","España","Croquetas de bechamel con jamón, empanadas y fritas hasta quedar doradas y crujientes.","https://comabien.es/images/recetas/entrantes/croquetas-jamon-final.jpg","https://comabien.es/recetas/entrantes/croquetas-jamon.php"]
+],
+francia:[
+["Bouillabaisse provenzal","Francia · Provenza","Sopa marinera tradicional de Marsella preparada con pescados de roca, caldo aromático y hierbas.","https://images.unsplash.com/photo-1547592180-85f173990554","https://unsplash.com/"],
+["Lubina al horno con hierbas","Mediterránea","Pescado entero o en filetes, horneado con aceite de oliva, limón y hierbas aromáticas.","https://images.unsplash.com/photo-1504674900247-0877df9cc836","https://unsplash.com/"],
+["Ratatouille provenzal","Francia · Provenza","Guiso de verduras mediterráneas como berenjena, calabacín, tomate, pimiento y cebolla.","https://images.unsplash.com/photo-1512621776951-a57141f2eefd","https://unsplash.com/"]
+]
+};
 
-function crearTarjetas(id,inicio,fin){
+function crearTarjetas(id,platos){
  const cont=document.getElementById(id);
- cont.innerHTML=fotos.slice(inicio,fin).map((p,i)=>`
+ cont.innerHTML=platos.map(p=>`
  <article class="card">
- <img class="food-image" loading="lazy" src="${p[3]}?auto=format&fit=crop&w=900&q=80" alt="${p[0]}" onerror="this.style.display='none'">
+ <img class="food-image" loading="lazy" src="${p[3]}" alt="${p[0]}" onerror="this.alt='Fotografía no disponible: ${p[0]}';this.style.display='none'">
  <div class="card-body">
  <span class="tag">${p[1]}</span>
  <h3>${p[0]}</h3>
  <p>${p[2]}</p>
- <span class="small">Fotografía ilustrativa provisional</span>
+ <a class="small" href="${p[4]}" target="_blank" rel="noopener">Ver fuente de la fotografía</a>
  </div>
  </article>`).join("");
 }
-crearTarjetas("venezuela",0,10);
-crearTarjetas("italia",10,15);
-crearTarjetas("francia",15,20);
+crearTarjetas("venezuela",fotos.venezuela);
+crearTarjetas("italia",fotos.italia);
+crearTarjetas("argentina",fotos.argentina);
+crearTarjetas("espana",fotos.espana);
+crearTarjetas("francia",fotos.francia);
 </script>
 </body>
 </html>

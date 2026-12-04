@@ -3,58 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#061a3b">
 <meta name="description" content="GASTROCOIN: gastronomía internacional e innovación blockchain. Fundador: Chef Ricardo Rodríguez.">
 <title>GASTROCOIN | Gastronomía e Innovación</title>
 <style>
-:root{--bg:#090909;--panel:#17130d;--gold:#d9b45b;--light:#f8e9bd;--muted:#c8c0af;--line:#69532c}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{margin:0;background:var(--bg);color:#f7f1e5;font:16px/1.7 Arial,sans-serif}
-a{color:var(--light)}
-header{position:sticky;top:0;z-index:10;background:#090909f5;border-bottom:1px solid var(--line);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px}
-.logo{font-size:23px;font-weight:900;letter-spacing:3px;color:var(--gold);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:15px}
-nav a{text-decoration:none;font-size:13px}
-nav a:hover{color:var(--gold)}
-.menu{display:none;background:transparent;color:var(--gold);border:1px solid var(--gold);padding:8px}
-.hero{text-align:center;padding:90px 20px;background:radial-gradient(ellipse at center,#493719,#1a140b 48%,#090909 78%)}
-.coin{width:120px;height:120px;border:5px double #fff0ad;border-radius:50%;display:grid;place-items:center;margin:auto;background:linear-gradient(135deg,#fff0ad,#b7832d,#f5d77d);color:#211605;font:bold 70px Georgia;box-shadow:0 0 40px #d9b45b55}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}
-h1{font-size:clamp(38px,8vw,72px);letter-spacing:5px;color:var(--light);line-height:1.1}
-h2{font-size:clamp(26px,4vw,37px);color:var(--light);line-height:1.2}
-h3{color:var(--gold)}
-.hero p{max-width:760px;margin:20px auto;color:#ddd4c2;font-size:19px}
-.founder-name{color:var(--light);font-size:20px;font-weight:bold}
-.founder-role{color:var(--gold);letter-spacing:3px;font-size:12px}
-main{max-width:1180px;margin:auto}
-section{padding:65px 6%;border-bottom:1px solid #2c2416}
-.lead{max-width:900px;color:#ddd4c2;font-size:17px}
+:root{--bg:#030a1c;--bg2:#071633;--panel:rgba(10,29,63,.78);--blue:#168bff;--electric:#19baff;--cyan:#55efff;--light:#e9f8ff;--muted:#b8cce8;--line:rgba(54,166,255,.34);--glow:rgba(0,174,255,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#123b79 0%,#071633 38%,#030817 78%);color:#f2f8ff;font:16px/1.75 Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 12% 30%,rgba(0,153,255,.13),transparent 28%),radial-gradient(circle at 90% 65%,rgba(0,225,255,.09),transparent 25%)}
+a{color:var(--cyan)}header{position:sticky;top:0;z-index:20;background:rgba(3,10,28,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);box-shadow:0 8px 35px rgba(0,0,0,.25);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:23px;font-weight:900;letter-spacing:3px;color:var(--cyan);text-decoration:none;text-shadow:0 0 22px rgba(25,186,255,.5)}
+nav{display:flex;flex-wrap:wrap;gap:15px}nav a{text-decoration:none;font-size:13px;color:#d9edff;transition:color .2s}nav a:hover{color:var(--cyan);text-shadow:0 0 12px var(--electric)}
+.menu{display:none;background:rgba(14,91,170,.25);color:var(--cyan);border:1px solid var(--blue);border-radius:8px;padding:8px 12px}
+.hero{text-align:center;padding:100px 20px 95px;background:radial-gradient(ellipse at center,rgba(15,111,214,.48),rgba(5,24,58,.62) 48%,transparent 78%);position:relative;overflow:hidden}
+.coin{width:132px;height:132px;border:2px solid #9cefff;border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle at 35% 25%,#b8f8ff,#168bff 48%,#06316d 85%);color:#fff;font:bold 76px Georgia;box-shadow:0 0 24px #168bff,0 0 65px rgba(0,210,255,.42),inset 0 0 25px rgba(255,255,255,.32)}
+.eyebrow{color:var(--cyan);letter-spacing:3px;font-size:12px;font-weight:bold;text-shadow:0 0 15px rgba(25,186,255,.4)}
+h1{font-size:clamp(38px,8vw,76px);letter-spacing:5px;color:#f0fbff;line-height:1.1;text-shadow:0 0 28px rgba(25,186,255,.45)}h2{font-size:clamp(26px,4vw,39px);color:#eaf8ff;line-height:1.2;text-shadow:0 0 20px rgba(22,139,255,.2)}h3{color:var(--cyan)}
+.hero p{max-width:760px;margin:20px auto;color:#d5e9ff;font-size:19px}.founder-name{color:#f0fbff;font-size:21px;font-weight:bold;text-shadow:0 0 18px rgba(25,186,255,.35)}.founder-role{color:var(--cyan);letter-spacing:3px;font-size:12px}
+main{max-width:1180px;margin:auto}section{padding:70px 6%;border-bottom:1px solid rgba(65,160,255,.18)}.lead{max-width:900px;color:#c9dcf5;font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.card{background:linear-gradient(145deg,#211a10,#100e0a);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-.card-body{padding:19px}
-.card p{color:#d2c9b8}
-.food-image{width:100%;height:205px;object-fit:cover;display:block;background:#211a10}
-.tag{display:inline-block;border:1px solid var(--line);padding:4px 10px;border-radius:20px;color:var(--light);font-size:12px}
-.btn{display:inline-block;background:linear-gradient(135deg,#f3d98e,#b17c27);color:#171006;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold}
-.btn-outline{background:transparent;border:1px solid var(--gold);color:var(--light)}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.address{padding:15px;background:#050505;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere;font:14px monospace;color:var(--light)}
-.notice{padding:20px;border:1px solid #80652d;background:#211c13;border-radius:9px;color:#e5dcc9}
-.profile{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:24px;align-items:start}.founder-photo{width:100%;max-height:470px;aspect-ratio:3/4;object-fit:cover;object-position:center top;border:2px solid var(--gold);border-radius:14px;box-shadow:0 12px 36px #0009}.profile-copy{padding:25px}@media(max-width:760px){.profile{grid-template-columns:1fr}.founder-photo{max-width:340px;margin:auto;display:block}}
-.profile-copy{padding:25px}
-.country{padding:20px;background:#17130d;border:1px solid var(--line);border-radius:10px}
-footer{text-align:center;padding:40px 15px;color:var(--muted);border-top:1px solid var(--line)}
-.small{font-size:12px;color:#999181}
-@media(max-width:760px){
- header{flex-wrap:wrap}.menu{display:block}
- nav{display:none;width:100%;flex-direction:column;gap:10px}
- nav.open{display:flex}
- nav a{padding:8px;border-bottom:1px solid #302718}
- .hero{padding:65px 18px}
- section{padding:45px 5%}
- .food-image{height:190px}
-}
+.card{background:linear-gradient(145deg,rgba(15,49,94,.88),rgba(5,19,46,.92));border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 35px rgba(0,0,0,.2),0 0 22px rgba(0,145,255,.08);transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(85,239,255,.7);box-shadow:0 16px 42px rgba(0,0,0,.28),0 0 26px rgba(0,174,255,.16)}
+.card-body{padding:21px}.card p{color:#c8d9ef}.food-image{width:100%;height:205px;object-fit:cover;display:block;background:#10294e}
+.tag{display:inline-block;border:1px solid rgba(85,239,255,.45);padding:4px 11px;border-radius:20px;color:var(--cyan);font-size:12px;background:rgba(15,128,205,.13)}
+.btn{display:inline-block;background:linear-gradient(120deg,#51eaff,#168bff 58%,#1765d2);color:#03152d;padding:12px 21px;border:1px solid rgba(157,246,255,.8);border-radius:9px;text-decoration:none;font-weight:900;box-shadow:0 7px 24px rgba(0,145,255,.28);transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn-outline{background:rgba(8,42,87,.45);border:1px solid var(--electric);color:#dffaff}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.address{padding:15px;background:rgba(1,8,23,.72);border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere;font:14px monospace;color:var(--cyan)}
+.notice{padding:20px;border:1px solid rgba(25,186,255,.5);background:linear-gradient(120deg,rgba(10,60,112,.45),rgba(5,23,53,.8));border-radius:12px;color:#dcecff;box-shadow:inset 0 0 24px rgba(0,145,255,.06)}
+.profile{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:24px;align-items:start}.founder-photo{width:100%;max-height:470px;aspect-ratio:3/4;object-fit:cover;object-position:center top;border:2px solid var(--cyan);border-radius:16px;box-shadow:0 0 0 5px rgba(22,139,255,.12),0 15px 48px rgba(0,0,0,.5),0 0 34px rgba(25,186,255,.24)}
+.profile-copy{padding:25px}.country{padding:20px;background:linear-gradient(145deg,rgba(14,47,89,.82),rgba(5,21,49,.92));border:1px solid var(--line);border-radius:12px}
+footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px solid var(--line);background:rgba(2,8,22,.7)}.small{font-size:12px;color:#9eb5d4}
+@media(max-width:760px){.profile{grid-template-columns:1fr}.founder-photo{max-width:340px;margin:auto;display:block}.hero{padding:72px 18px}.coin{width:112px;height:112px;font-size:64px}section{padding:48px 5%}}
+@media(max-width:760px){header{flex-wrap:wrap}.menu{display:block}nav{display:none;width:100%;flex-direction:column;gap:10px}nav.open{display:flex}nav a{padding:8px;border-bottom:1px solid rgba(54,166,255,.2)}.food-image{height:190px}}
+
 </style>
 </head>
 <body>

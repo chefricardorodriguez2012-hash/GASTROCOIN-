@@ -1,6 +1,6 @@
 # GASTROCOIN — EXPEDIENTE PREPARATORIO COINGECKO PREVIEW LISTING
 
-Versión 1.1 — 6 de diciembre de 2026  
+Versión 1.2 — 6 de diciembre de 2026  
 Responsable declarado: Ricardo Rodríguez  
 Estado: BORRADOR INTERNO — NO PRESENTADO  
 Modalidad objetivo: Preview Listing, no Active Listing.
@@ -27,7 +27,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 
 ## 3. Ficha técnica y consistencia del contrato
 - Nombre: GASTROCOIN.
-- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. Un registro RPC histórico de solo lectura del 11–12 de noviembre de 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. Sin embargo, el artefacto `GASTROCOIN-verificacion.json` contiene un constructor con símbolo `GASTRO`, mientras el Solidity actual declara `GASTROCOIN`. Como el símbolo se fija al desplegar, el símbolo efectivo queda PENDIENTE DE REVALIDACIÓN hasta repetir `symbol()` y reconciliar el artefacto con el bytecode. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152.
+- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. Un registro RPC histórico de solo lectura del 11–12 de noviembre de 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. El 6 de diciembre de 2026 se corrigió `GASTROCOIN-verificacion.json`; su constructor ahora coincide con `contracts/GastroCoin.sol` y declara símbolo `GASTROCOIN`. Esto resuelve la discrepancia entre los dos archivos fuente del repositorio, pero no sustituye una nueva lectura RPC ni prueba por sí solo que el bytecode desplegado coincida con el código actual. Repetir getters y reconciliar bytecode antes de presentar. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152.
 - Estándar: ERC-20.
 - Red documentada: Polygon Amoy testnet.
 - Chain ID: 80002.
@@ -42,7 +42,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 Antes de presentar, leer name(), symbol(), decimals() y totalSupply() directamente en la dirección exacta y alinear todos los documentos con esos resultados. No modificar ni desplegar contratos como parte de esta preparación.
 
 ## 4. Explorador y evidencia técnica
-La dirección registrada corresponde a Polygon Amoy testnet. Hay registros históricos de consulta RPC de solo lectura (11–12 nov 2026) para name(), symbol(), decimals() y totalSupply(), que reportan GASTROCOIN, GASTROCOIN, 18 y 1.000.000.000. Repetir la lectura y guardar evidencia fechada actual; comprobar también el código publicado, titular inicial y eventos. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o distribución sin pruebas.
+La dirección registrada corresponde a Polygon Amoy testnet. Hay registros históricos de consulta RPC de solo lectura (11–12 nov 2026) para name(), symbol(), decimals() y totalSupply(), que reportan GASTROCOIN, GASTROCOIN, 18 y 1.000.000.000. El 6-dic-2026 se alineó el artefacto JSON del repositorio con el Solidity actual. Falta repetir la lectura en RPC, comprobar bytecode, titular inicial y eventos para guardar evidencia actual y conciliar saldos. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o distribución sin pruebas.
 
 ## 5. Equipo, web y canales
 - Fundador/responsable declarado: Ricardo Rodríguez.
@@ -93,7 +93,8 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 
 ## Pendientes maestros antes del envío
 - [x] Existe registro histórico de consulta RPC de name(), symbol(), decimals() y totalSupply().
-- [ ] Resolver discrepancia de símbolo entre el registro RPC histórico (`GASTROCOIN`) y el artefacto de verificación (`GASTRO`) con nueva lectura y reconciliación del bytecode.
+- [x] Corregir el artefacto de verificación del repositorio para que su constructor use `GASTROCOIN`, igual que el Solidity actual (6-dic-2026).
+- [ ] Repetir getters RPC y reconciliar bytecode desplegado con fuente.
 - [ ] Confirmar contrato y red con evidencia.
 - [ ] Confirmar el símbolo desplegado y alinear el ticker definitivo en web, documentación y formulario.
 - [ ] Revisar enlaces y titularidad de redes.

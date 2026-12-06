@@ -165,3 +165,21 @@ La ejecución de GitHub Actions asociada al commit `abe07088542bc2a3da7631c48bc6
 El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la lectura de los getters del contrato Amoy, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
 
 No se anunciará ni publicará una fecha de TGE, exchange, mercado, liquidez, contrato de producción o distribución que no haya sido confirmada por el responsable del proyecto y respaldada por evidencia. La prioridad es entregar información completa, coherente y comprobable, no maximizar la velocidad a costa de credibilidad.
+
+
+## 14. Paquete de presentación en inglés y consulta preventiva
+
+Se creó el documento complementario **COINGECKO_SUBMISSION_PACK_EN.md**, que contiene:
+- Descripción institucional larga y corta en inglés.
+- Texto preliminar para el campo “Additional Information” de Preview Listing.
+- Enlaces de evidencia del sitio, repositorio, contrato testnet y documentación.
+- Declaraciones prudentes sobre contrato, suministro, circulación, mercados y auditoría.
+- Borrador de publicación pública de verificación (no publicado).
+- Plantilla TGE vacía (no es anuncio y no debe publicarse).
+- Borrador de consulta a CoinGecko Support para aclarar por escrito el caso de TGE sin fecha y el uso de exchange placeholder (no enviado).
+
+Enlace: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/COINGECKO_SUBMISSION_PACK_EN.md
+
+También se corrigió `docs-preview/README.md`, que contenía un símbolo obsoleto (“GASTRO”), para distinguir el símbolo de la fuente actual del símbolo real aún pendiente de lectura en la instancia desplegada. Se ajustó `COINGECKO_ACTIVE_LISTING_READINESS.md` para no presentar los valores de la fuente como getters confirmados del contrato desplegado.
+
+**No se ha publicado ninguna comunicación en redes, no se ha enviado consulta a CoinGecko, no se ha enviado solicitud y no se ha realizado ninguna operación blockchain.**

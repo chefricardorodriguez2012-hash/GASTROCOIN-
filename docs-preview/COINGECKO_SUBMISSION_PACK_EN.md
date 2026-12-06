@@ -146,3 +146,34 @@ This demonstrates that the repository's configured automated tests and compilati
 - Official request portal: https://partner.coingecko.com/request-form/new
 
 CoinGecko states that listing is free and that meeting published criteria does not guarantee approval. Do not pay third parties claiming to guarantee a listing.
+
+
+## 14. CoinGecko Support clarification request — draft only
+
+**Subject:** Preview Listing eligibility clarification — GASTROCOIN TGE not yet scheduled
+
+Hello CoinGecko Support Team,
+
+We are preparing a potential Preview Listing request for GASTROCOIN and would appreciate clarification before submitting, to ensure that we follow the current requirements correctly.
+
+The project is still in preparation. Its currently documented ERC-20 implementation is on Polygon Amoy testnet (chain ID 80002). A production network, production contract, TGE date/time and exchange arrangements have not yet been confirmed.
+
+We have reviewed the Preview Listing guidance, which requests official announcement links confirming the scheduled TGE date and time. The same guidance also indicates that applicants may select “Yet to be Confirmed” when the exact TGE date and time are not yet confirmed.
+
+Could you please clarify:
+
+1. Can a project submit a Preview Listing request while its TGE date and time are genuinely still unconfirmed, by selecting “Yet to be Confirmed”?
+2. If so, what official announcement link should be supplied in the Preview Listing Verification Links field when no TGE date/time announcement can truthfully be published yet?
+3. If no exchange has been selected or confirmed, should the applicant use the placeholder procedure described in the guide, and what general URL is acceptable without implying an exchange relationship?
+4. Does CoinGecko consider a Polygon Amoy testnet deployment sufficient supporting technical context for a Preview Listing request, or must a production-chain contract already be available?
+
+We do not wish to publish an unconfirmed launch date, imply an exchange partnership that does not exist, or misrepresent a testnet deployment as a production asset. We would be grateful for your written guidance on the correct and eligible path.
+
+Project website: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
+Public repository: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-
+
+Kind regards,  
+GASTROCOIN Project Team  
+Project lead: Ricardo Rodríguez
+
+**Status:** Draft only. Not sent. Send only through CoinGecko's official Support Center after the project lead approves.

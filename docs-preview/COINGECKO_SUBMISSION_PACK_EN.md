@@ -46,16 +46,16 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Chain ID | 80002 |
 | Recorded testnet address | 0xf876969b2cA284b7185e656A62b03ad27fDd235a |
 | Production/mainnet contract | Not confirmed |
-| Deployed instance name | GASTROCOIN — historical read-only RPC result (11 Nov 2026) |
-| Deployed instance symbol | GASTROCOIN — historical read-only RPC result (11–12 Nov 2026) |
-| Deployed instance decimals | 18 — historical read-only RPC result (12 Nov 2026) |
-| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — historical read-only RPC result (11–12 Nov 2026) |
+| Deployed instance name | Historical read-only RPC record: GASTROCOIN; recheck before submission |
+| Deployed instance symbol | Pending revalidation: historical RPC record says GASTROCOIN, but verification artifact source says GASTRO |
+| Deployed instance decimals | 18 — historical read-only RPC record (12 Nov 2026); recheck before submission |
+| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — historical read-only RPC record (11–12 Nov 2026); recheck before submission |
 | Deployment transaction / block | `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` / 52604152 |
 | Circulating supply | Not established |
 | Active trading market | Not established |
 | Independent security audit | Not evidenced |
 
-**Evidence note:** historical read-only RPC records from 11–12 November 2026 report the deployed Amoy getters as name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. The source file cannot change an already deployed contract. Repeat the read and save dated evidence before external submission.
+**Evidence discrepancy:** historical read-only RPC records from 11–12 November 2026 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. However, the repository's `GASTROCOIN-verificacion.json` contains a constructor with symbol `GASTRO`, while the current Solidity source uses `GASTROCOIN`. Because the deployed ERC-20 symbol is immutable, do not state the deployed symbol as settled until `symbol()` is read again and the verification artifact is reconciled with deployed bytecode.
 
 ## 5. Tokenomics disclosure
 
@@ -123,7 +123,8 @@ Do not submit unconfirmed social accounts or invented contact details. CoinGecko
 
 Do not submit until the following are resolved or CoinGecko Support has explicitly clarified the applicable requirement:
 
-- [x] Historical read-only RPC getter results recorded for the exact Amoy address; repeat the read and save fresh dated evidence before external submission.
+- [x] Historical read-only RPC getter records exist for the exact Amoy address.
+- [ ] Resolve the conflict between historical RPC symbol `GASTROCOIN` and verification artifact constructor symbol `GASTRO` with a fresh direct read and bytecode/source reconciliation.
 - [ ] Reconcile deployment metadata and source-verification artifact with the deployed bytecode/compiler settings.
 - [ ] Confirm the official website loads reliably and its links, project purpose, team/contact and social profiles are complete.
 - [ ] Confirm ownership and website linkage of official social accounts.

@@ -27,7 +27,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 
 ## 3. Ficha técnica y consistencia del contrato
 - Nombre: GASTROCOIN.
-- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. La instancia desplegada fue consultada mediante RPC de solo lectura el 11–12 de noviembre de 2026: name() = GASTROCOIN, symbol() = GASTROCOIN, decimals() = 18 y totalSupply() = 1.000.000.000 × 10^18 unidades base. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152. Repetir la consulta y conservar evidencia fechada antes de presentar.
+- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. Un registro RPC histórico de solo lectura del 11–12 de noviembre de 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. Sin embargo, el artefacto `GASTROCOIN-verificacion.json` contiene un constructor con símbolo `GASTRO`, mientras el Solidity actual declara `GASTROCOIN`. Como el símbolo se fija al desplegar, el símbolo efectivo queda PENDIENTE DE REVALIDACIÓN hasta repetir `symbol()` y reconciliar el artefacto con el bytecode. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152.
 - Estándar: ERC-20.
 - Red documentada: Polygon Amoy testnet.
 - Chain ID: 80002.
@@ -92,9 +92,10 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 - Tras enviar: guardar correo y Request ID, responder al post de verificación y monitorizar el panel. No duplicar solicitudes.
 
 ## Pendientes maestros antes del envío
-- [x] Consultar históricamente por RPC de solo lectura name(), symbol(), decimals() y totalSupply(); repetir lectura y guardar evidencia actual antes de presentar.
+- [x] Existe registro histórico de consulta RPC de name(), symbol(), decimals() y totalSupply().
+- [ ] Resolver discrepancia de símbolo entre el registro RPC histórico (`GASTROCOIN`) y el artefacto de verificación (`GASTRO`) con nueva lectura y reconciliación del bytecode.
 - [ ] Confirmar contrato y red con evidencia.
-- [x] Alinear ticker en web y documentación con la lectura histórica de la instancia Amoy.
+- [ ] Confirmar el símbolo desplegado y alinear el ticker definitivo en web, documentación y formulario.
 - [ ] Revisar enlaces y titularidad de redes.
 - [ ] Confirmar email institucional.
 - [ ] Definir TGE y publicar anuncio verificable con fecha/hora UTC.
@@ -163,7 +164,7 @@ La ejecución de GitHub Actions asociada al commit `abe07088542bc2a3da7631c48bc6
 
 ## 13. Decisión de presentación responsable
 
-El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la repetición y archivo de evidencia actual de los getters Amoy, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
+El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la revalidación del símbolo y la reconciliación del bytecode/artefacto, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
 
 No se anunciará ni publicará una fecha de TGE, exchange, mercado, liquidez, contrato de producción o distribución que no haya sido confirmada por el responsable del proyecto y respaldada por evidencia. La prioridad es entregar información completa, coherente y comprobable, no maximizar la velocidad a costa de credibilidad.
 

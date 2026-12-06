@@ -9,7 +9,7 @@ TGE: todavía no definido.
 ## Estado del proyecto
 GASTROCOIN tiene una implementación documentada en Polygon Amoy testnet (chain ID 80002), contrato registrado: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
 
-Los getters de la instancia Amoy fueron consultados mediante RPC de solo lectura el 11–12 de noviembre de 2026: name() = GASTROCOIN, symbol() = GASTROCOIN, decimals() = 18 y totalSupply() = 1.000.000.000 × 10^18 unidades base. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` (bloque 52604152). Repetir la consulta y guardar evidencia fechada antes de enviar.
+Existe un registro RPC histórico de solo lectura (11–12 nov 2026) que reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. Sin embargo, el artefacto `GASTROCOIN-verificacion.json` del repositorio contiene un constructor con símbolo `GASTRO`, distinto del Solidity actual (`GASTROCOIN`). Por tanto, el símbolo desplegado está pendiente de revalidación y el bytecode debe reconciliarse con el artefacto antes de enviar. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` (bloque 52604152).
 
 No presentar esta dirección como contrato Polygon Mainnet ni como activo con mercado activo.
 
@@ -17,9 +17,9 @@ No presentar esta dirección como contrato Polygon Mainnet ni como activo con me
 La guía oficial vigente de CoinGecko exige anuncios oficiales verificables que indiquen fecha y hora del TGE, además de prueba de que el equipo presentó la solicitud. Aunque el formulario permite marcar la fecha como “Yet to be Confirmed”, la guía también solicita enlaces de anuncio verificables. Como el TGE sigue sin definirse, el expediente puede prepararse pero no está listo para envío.
 
 ## Lista de preparación
-- [x] Getters name(), symbol(), decimals() y totalSupply() consultados históricamente por RPC de solo lectura; resultados documentados.
-- [x] Nombre y símbolo de la instancia documentados como GASTROCOIN / GASTROCOIN.
-- [x] Ticker de la web alineado con la lectura histórica; repetir comprobación antes del envío.
+- [x] Existe registro histórico de getters por RPC de solo lectura.
+- [ ] Resolver discrepancia entre el símbolo del artefacto de verificación (`GASTRO`) y el registro RPC histórico (`GASTROCOIN`) mediante nueva lectura y reconciliación del bytecode.
+- [ ] Confirmar ticker de la instancia desplegada y alinear la solicitud con el resultado verificado.
 - [ ] Revisar web y redes oficiales enlazadas entre sí.
 - [ ] Confirmar contacto institucional.
 - [ ] Documentar suministro, circulación y distribución con evidencia.

@@ -5,12 +5,12 @@ This is a **testnet-only prototype**, not a launched cryptocurrency, investment,
 ## Contract behavior
 
 - Name: GASTROCOIN
-- Symbol: GASTRO
+- Symbol in current Solidity source: GASTROCOIN
 - Decimals: 18
-- Fixed supply: 1,000,000,000 GASTRO
+- Fixed supply: 1,000,000,000 GASTROCOIN
 - Initial supply is minted once to the deployer/initial holder.
 - No mint function, no transfer tax, no pause/admin controls.
-- This prototype does NOT implement the proposed treasury/reward allocations yet.
+- This prototype does NOT implement the proposed treasury/reward allocations yet. The deployed Amoy instance keeps the name and symbol set at its original deployment; source changes do not alter it.
 
 ## Requirements
 

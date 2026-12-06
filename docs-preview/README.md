@@ -4,7 +4,7 @@ Proyecto de ecosistema digital relacionado con gastronomía, tecnología blockch
 
 ## Identidad
 Nombre: GASTROCOIN  
-Símbolo leído históricamente en la instancia Amoy: GASTROCOIN (RPC de solo lectura, 11–12 nov 2026). Los cambios de fuente no modifican contratos existentes; repetir la lectura antes de presentar.  
+Símbolo de la instancia Amoy: pendiente de revalidación. Un registro RPC histórico reportó GASTROCOIN, pero el artefacto de código verificado del repositorio contiene un constructor con símbolo GASTRO. Los cambios de fuente no modifican contratos existentes; reconciliar bytecode y repetir la lectura antes de presentar.  
 Fundador y director declarado: Ricardo Rodríguez.  
 Web oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 

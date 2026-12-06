@@ -10,7 +10,8 @@ This is a **testnet-only prototype**, not a launched cryptocurrency, investment,
 - Fixed supply: 1,000,000,000 GASTROCOIN
 - Initial supply is minted once to the deployer/initial holder.
 - No mint function, no transfer tax, no pause/admin controls.
-- This prototype does NOT implement the proposed treasury/reward allocations yet. The deployed Amoy instance keeps the name and symbol set at its original deployment; source changes do not alter it.
+- The deployed Amoy instance was historically read through RPC: name `GASTROCOIN`, symbol `GASTROCOIN`, decimals `18`, total supply `1,000,000,000` (read-only records dated 11–12 Nov 2026; repeat before external submission).
+- This prototype does NOT implement the proposed treasury/reward allocations yet. The full supply was minted to the initial holder at deployment; current distribution and circulating supply require a fresh on-chain reconciliation.
 
 ## Requirements
 

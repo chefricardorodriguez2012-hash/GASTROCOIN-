@@ -16,7 +16,7 @@ Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 - Chain ID: 80002.
 - Contrato: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
 - Explorador: https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a
-- Consulta RPC directa: 6-dic-2026 07:46:55 UTC, bloque 54720390.
+- Consulta RPC directa: 6-dic-2026 07:54:26 UTC, bloque 54720841.
 - Lecturas: name=GASTROCOIN, symbol=GASTROCOIN, decimals=18, totalSupply=1.000.000.000 × 10^18.
 - Bytecode observado: 3.727 bytes.
 - Sourcify: coincidencia exacta de creación y runtime (`exact_match`), verificada 11-nov-2026 21:16:37 UTC: https://sourcify.dev/server/v2/contract/80002/0xf876969b2cA284b7185e656A62b03ad27fDd235a
@@ -28,9 +28,9 @@ Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 - Auditoría independiente: no acreditada.
 
 ## Distribución on-chain observada
-La lectura de eventos `Transfer` desde el despliegue hasta el bloque 54720292 encontró tres eventos: emisión inicial de 1.000.000.000 al receptor inicial, transferencia de 1 token a `0xb97403fcc539c6524c0bf922f507932640800417` (bloque 52612119), y transferencia de 999.999.999 a `0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d` (bloque 54594429).
+La lectura de eventos `Transfer` desde el despliegue hasta el bloque 54720841 encontró tres eventos: emisión inicial de 1.000.000.000 al receptor inicial, transferencia de 1 token a `0xb97403fcc539c6524c0bf922f507932640800417` (bloque 52612119), y transferencia de 999.999.999 a `0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d` (bloque 54594429).
 
-Los balances directos `balanceOf` consultados en el bloque 54720390 fueron:
+Los balances directos `balanceOf` consultados en el bloque 54720841 fueron:
 - `0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d`: 999.999.999 GASTROCOIN.
 - `0xb97403fcc539c6524c0bf922f507932640800417`: 1 GASTROCOIN.
 - Receptor inicial/desplegador `0xda52fd5e7fef7b8d410da117c6bd5ba0b15f9ef4`: 0 GASTROCOIN.

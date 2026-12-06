@@ -19,7 +19,7 @@ GASTROCOIN is a digital-asset project led by Ricardo Rodríguez, exploring the i
 GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que explora la relación entre gastronomía y tecnología blockchain. El proyecto prepara su documentación pública, información técnica y materiales de ecosistema. La implementación documentada actualmente corresponde a Polygon Amoy, una red de pruebas. No se presenta como activo desplegado en mainnet, negociado activamente ni aprobado/listado por CoinGecko. La red de producción, fecha de lanzamiento, distribución y acuerdos de mercado se comunicarán únicamente cuando estén confirmados y puedan verificarse.
 ## 3. Ficha técnica y consistencia del contrato
 - Nombre: GASTROCOIN.
-- Lectura RPC directa del 6-dic-2026, bloque 54720390: name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000 × 10^18. Sourcify devuelve `exact_match` para creación y runtime (verificado 11-nov-2026). El bytecode consultado mide 3.727 bytes. El artefacto `GASTROCOIN-verificacion.json` fue alineado con `contracts/GastroCoin.sol` el 6-dic-2026. Transacción de despliegue: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152.
+- Lectura RPC directa del 6-dic-2026, bloque 54720841: name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000 × 10^18. Sourcify devuelve `exact_match` para creación y runtime (verificado 11-nov-2026). El bytecode consultado mide 3.727 bytes. El artefacto `GASTROCOIN-verificacion.json` fue alineado con `contracts/GastroCoin.sol` el 6-dic-2026. Transacción de despliegue: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152.
 - Estándar: ERC-20.
 - Red documentada: Polygon Amoy testnet.
 - Chain ID: 80002.
@@ -32,7 +32,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 - Auditoría independiente: no acreditada.
 Antes de presentar, leer name(), symbol(), decimals() y totalSupply() directamente en la dirección exacta y alinear todos los documentos con esos resultados. No modificar ni desplegar contratos como parte de esta preparación.
 ## 4. Explorador y evidencia técnica
-La dirección corresponde a Polygon Amoy testnet. La lectura RPC directa del 6-dic-2026 (bloque 54720390) confirma name/symbol GASTROCOIN, 18 decimales y totalSupply 1.000.000.000. Sourcify informa coincidencia exacta. La conciliación de tres eventos Transfer y balances actuales se documenta en la ficha tokenomics. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o circulación sin pruebas.
+La dirección corresponde a Polygon Amoy testnet. La lectura RPC directa del 6-dic-2026 (bloque 54720841) confirma name/symbol GASTROCOIN, 18 decimales y totalSupply 1.000.000.000. Sourcify informa coincidencia exacta. La conciliación de tres eventos Transfer y balances actuales se documenta en la ficha tokenomics. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o circulación sin pruebas.
 ## 5. Equipo, web y canales
 - Fundador/responsable declarado: Ricardo Rodríguez.
 - Web: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/

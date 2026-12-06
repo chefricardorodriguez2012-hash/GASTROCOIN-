@@ -1,15 +1,15 @@
 # GASTROCOIN — TOKENOMICS Y ESTADO DE DISTRIBUCIÓN
 
-## Parámetros leídos de la instancia Polygon Amoy
+## Parámetros técnicos y registros históricos de Polygon Amoy
 - Nombre ERC-20 leído por RPC: GASTROCOIN.
-- Símbolo ERC-20 leído por RPC: GASTROCOIN.
+- Símbolo ERC-20 de la instancia: pendiente de revalidación por discrepancia documental.
 - Estándar: ERC-20.
 - Decimales leídos por RPC: 18.
 - Suministro total leído por RPC: 1.000.000.000 GASTROCOIN.
 - Red documentada para el despliegue existente: Polygon Amoy testnet, chain ID 80002.
 - Contrato registrado: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
 
-**Evidencia de lectura:** name(), symbol(), decimals() y totalSupply() se consultaron mediante RPC de solo lectura el 11–12 de noviembre de 2026. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`, bloque 52604152. La lectura histórica no sustituye una comprobación actual antes de una solicitud externa.
+**Advertencia de consistencia:** el registro RPC histórico del 11–12 nov 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. Sin embargo, `GASTROCOIN-verificacion.json` contiene un constructor `ERC20("GASTROCOIN", "GASTRO")`, distinto del archivo Solidity actual. Por ello, el símbolo desplegado está pendiente de revalidación y reconciliación con el bytecode. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`, bloque 52604152.
 
 ## Distribución propuesta — NO EJECUTADA
 La siguiente tabla es únicamente una propuesta histórica de planificación. No constituye asignación on-chain, titularidad separada, bloqueo, vesting, circulación ni compromiso definitivo.

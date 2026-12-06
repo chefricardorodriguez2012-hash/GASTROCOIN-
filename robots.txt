@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/sitemap.xml

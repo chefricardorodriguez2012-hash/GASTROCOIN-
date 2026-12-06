@@ -1,35 +1,26 @@
 # GASTROCOIN
 ## IDENTIDAD EMPRESARIAL
 
-**Versión:** 1.0
-**Año:** 2026
-**Proyección:** Internacional
+**Versión:** 1.1  
+**Año:** 2026  
+**Proyección:** Internacional  
 **Sector:** Tecnología, gastronomía y economía digital.
 
 ---
 
 ## 1. PRESENTACIÓN
 
-GASTROCOIN es un proyecto tecnológico orientado
-a desarrollar un ecosistema que conecte la
-gastronomía, el comercio y la tecnología blockchain.
+GASTROCOIN es un proyecto tecnológico en desarrollo orientado a explorar conexiones entre gastronomía, comercio y tecnología blockchain.
 
-Su objetivo es generar oportunidades de colaboración
-entre restaurantes, consumidores, profesionales
-gastronómicos, comerciantes y aliados estratégicos.
+Su objetivo es investigar oportunidades de colaboración entre restaurantes, consumidores, profesionales gastronómicos, comerciantes y aliados estratégicos, sujetas a validación técnica, comercial y legal.
 
 ## 2. MISIÓN
 
-Desarrollar soluciones innovadoras que integren
-gastronomía, comercio y tecnología blockchain,
-promoviendo nuevas oportunidades económicas,
-comerciales y digitales.
+Desarrollar progresivamente soluciones que integren gastronomía, comercio y tecnología blockchain, con transparencia, seguridad y responsabilidad.
 
 ## 3. VISIÓN
 
-Construir un ecosistema internacional reconocido
-por conectar el sector gastronómico con la innovación
-tecnológica y la economía digital.
+Construir un ecosistema internacional reconocido por conectar el sector gastronómico con la innovación tecnológica y la economía digital.
 
 ## 4. OBJETIVOS
 
@@ -37,7 +28,7 @@ tecnológica y la economía digital.
 - Desarrollar aplicaciones de tecnología blockchain.
 - Crear oportunidades para restaurantes y comercios.
 - Construir alianzas comerciales internacionales.
-- Desarrollar utilidades reales para GASTROCOIN.
+- Investigar utilidades para GASTROCOIN.
 - Promover transparencia y seguridad tecnológica.
 
 ## 5. VALORES CORPORATIVOS
@@ -52,12 +43,10 @@ tecnológica y la economía digital.
 
 ## 6. IDENTIDAD DE MARCA
 
-Nombre: GASTROCOIN
+Nombre del token: GASTROCOIN  
+Símbolo on-chain comprobado: GASTROCOIN
 
-Símbolo: GASTRO
-
-Personalidad: moderna, tecnológica,
-internacional y vinculada a la gastronomía.
+Personalidad: moderna, tecnológica, internacional y vinculada a la gastronomía.
 
 Colores institucionales propuestos:
 - Negro: elegancia y profesionalismo.
@@ -66,34 +55,25 @@ Colores institucionales propuestos:
 
 ## 7. ESLOGAN PROPUESTO
 
-El sabor de la innovación,
+El sabor de la innovación,  
 el futuro de la economía digital.
 
 ## 8. PROPÓSITO
 
-Conectar el mundo gastronómico con las
-oportunidades de la economía digital.
+Conectar el mundo gastronómico con las oportunidades de la economía digital.
 
 ## 9. PRINCIPIOS DE TRANSPARENCIA
 
-GASTROCOIN es actualmente un proyecto
-en desarrollo tecnológico.
+GASTROCOIN es actualmente un proyecto en desarrollo tecnológico. El contrato existente está desplegado en Polygon Amoy testnet, chain ID 80002; no es un contrato de Polygon Mainnet.
 
-La existencia del token no garantiza
-un precio futuro, rentabilidad ni liquidez.
-
-Su desarrollo comercial, legal y tecnológico
-deberá avanzar mediante pruebas, auditorías
-y cumplimiento de las normas aplicables.
+La existencia del token no garantiza precio futuro, rentabilidad, liquidez ni listado. Su desarrollo comercial, legal y tecnológico deberá avanzar mediante pruebas, auditorías y cumplimiento de las normas aplicables.
 
 ## 10. PROYECCIÓN
 
-El proyecto contempla una expansión internacional
-progresiva, comenzando por la consolidación
-de su infraestructura tecnológica y empresarial.
+El proyecto contempla una expansión internacional progresiva, comenzando por la consolidación de su infraestructura tecnológica y empresarial.
 
 ---
 
-GASTROCOIN
-Documento institucional en desarrollo.
+GASTROCOIN  
+Documento institucional en desarrollo.  
 2026

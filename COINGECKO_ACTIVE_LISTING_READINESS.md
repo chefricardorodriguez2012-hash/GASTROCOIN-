@@ -1,15 +1,16 @@
 # GASTROCOIN — CoinGecko Active Listing Readiness
 
 **Project:** GASTROCOIN  
-**Token name:** GASTROCOIN  
-**Ticker/symbol:** GASTROCOIN  
+**Token name in current Solidity source:** GASTROCOIN  
+**Symbol in current Solidity source:** GASTROCOIN  
 **Project lead:** Ricardo Rodríguez  
 **Current verified deployment:** Polygon Amoy testnet (chain ID 80002)  
 **Current contract:** 0xf876969b2cA284b7185e656A62b03ad27fDd235a  
-**Total supply:** 1,000,000,000 GASTROCOIN  
-**Decimals:** 18  
-**Deployment block:** 52604152  
-**Source verification:** The user reports exact source-code verification on Polygon Amoy.
+**Maximum supply constant in current source:** 1,000,000,000 tokens  
+**Decimals in current source implementation:** 18  
+**Deployed instance getters (name, symbol, decimals, totalSupply):** not independently read and recorded in this review  
+**Deployment block:** 52604152 (previously recorded; re-check against the explorer before external use)  
+**Source verification:** A verification artifact is present in the repository and prior project records report verification on Polygon Amoy; its exact match to the deployed bytecode, compiler version and settings has not yet been independently reconciled in this review.
 
 > IMPORTANT: This is a testnet deployment. It is not a Polygon Mainnet token and must not be represented as a live, publicly tradable asset. Do not submit this Amoy contract as though it were the production/mainnet contract.
 
@@ -63,7 +64,7 @@ CoinGecko's published prerequisite is that the asset must be actively tradable o
 
 ## Draft project description (review before publication)
 
-GASTROCOIN is a digital token project led by Ricardo Rodríguez. The project is preparing its production deployment, public documentation and transparent market infrastructure. Official contract, network, supply, distribution and market details will be published through the project's official channels and verified block explorer. This description makes no claim of exchange listing, guaranteed liquidity, investment return or CoinGecko approval.
+GASTROCOIN is a digital-asset initiative led by Ricardo Rodríguez, exploring the intersection of gastronomy and blockchain technology. The project is preparing its public documentation and technical disclosures. Its currently documented ERC-20 implementation is on Polygon Amoy testnet and is for testing purposes only. A production network, production contract, TGE schedule, circulating supply and market arrangements have not yet been confirmed. This description makes no claim of exchange listing, guaranteed liquidity, investment return or CoinGecko approval.
 
 ## Application checklist
 

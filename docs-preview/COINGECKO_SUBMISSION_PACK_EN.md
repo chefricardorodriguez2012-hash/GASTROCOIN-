@@ -47,7 +47,7 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Recorded testnet address | 0xf876969b2cA284b7185e656A62b03ad27fDd235a |
 | Production/mainnet contract | Not confirmed |
 | Deployed instance name | Historical read-only RPC record: GASTROCOIN; recheck before submission |
-| Deployed instance symbol | Pending revalidation: historical RPC record says GASTROCOIN, but verification artifact source says GASTRO |
+| Deployed instance symbol | Historical RPC record: GASTROCOIN; current repository verification input now matches source (`GASTROCOIN`); fresh RPC read still required before submission |
 | Deployed instance decimals | 18 — historical read-only RPC record (12 Nov 2026); recheck before submission |
 | Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — historical read-only RPC record (11–12 Nov 2026); recheck before submission |
 | Deployment transaction / block | `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` / 52604152 |
@@ -55,7 +55,7 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Active trading market | Not established |
 | Independent security audit | Not evidenced |
 
-**Evidence discrepancy:** historical read-only RPC records from 11–12 November 2026 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. However, the repository's `GASTROCOIN-verificacion.json` contains a constructor with symbol `GASTRO`, while the current Solidity source uses `GASTROCOIN`. Because the deployed ERC-20 symbol is immutable, do not state the deployed symbol as settled until `symbol()` is read again and the verification artifact is reconciled with deployed bytecode.
+**Evidence status:** historical read-only RPC records from 11–12 November 2026 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. On 6 December 2026, the repository verification input `GASTROCOIN-verificacion.json` was corrected and now contains the same `GASTROCOIN` constructor symbol as `contracts/GastroCoin.sol`. This resolves the repository-file mismatch, but it does not independently prove that the deployed bytecode matches the current source or replace a fresh read of `name()`, `symbol()`, `decimals()` and `totalSupply()` from the Amoy RPC. Keep the fresh RPC/bytecode reconciliation gate open until those checks are repeated.
 
 ## 5. Tokenomics disclosure
 
@@ -124,7 +124,8 @@ Do not submit unconfirmed social accounts or invented contact details. CoinGecko
 Do not submit until the following are resolved or CoinGecko Support has explicitly clarified the applicable requirement:
 
 - [x] Historical read-only RPC getter records exist for the exact Amoy address.
-- [ ] Resolve the conflict between historical RPC symbol `GASTROCOIN` and verification artifact constructor symbol `GASTRO` with a fresh direct read and bytecode/source reconciliation.
+- [x] Align the repository verification input constructor symbol with current Solidity source (`GASTROCOIN`) on 6 December 2026.
+- [ ] Repeat direct Amoy RPC getter reads and reconcile deployed bytecode/source before submission.
 - [ ] Reconcile deployment metadata and source-verification artifact with the deployed bytecode/compiler settings.
 - [ ] Confirm the official website loads reliably and its links, project purpose, team/contact and social profiles are complete.
 - [ ] Confirm ownership and website linkage of official social accounts.
@@ -138,8 +139,9 @@ Do not submit until the following are resolved or CoinGecko Support has explicit
 
 The GitHub Actions run for commit `abe07088542bc2a3da7631c48bc69597c5fd6dc3` completed successfully. The workflow completed dependency installation, `npm test`, and `npm run compile`.
 
-- CI run: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47621825239
-- Commit: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/commit/abe07088542bc2a3da7631c48bc69597c5fd6dc3
+- Latest CI run (contract tests): https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47623825411 — success for commit `bbdec66d06345333651feaff98a6dd2a42042b73`.
+- Latest GitHub Pages deployment workflow: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47623825382 — success for the same commit.
+- These runs confirm CI and deployment workflow completion; a separate live visual/browser check of the published page remains outstanding.
 
 This demonstrates that the repository's configured automated tests and compilation passed in that CI environment. It is not an independent security audit, does not prove the deployed Amoy contract matches the current source, and is not a CoinGecko endorsement.
 

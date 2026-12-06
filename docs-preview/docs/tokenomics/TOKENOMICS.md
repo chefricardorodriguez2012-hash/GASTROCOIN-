@@ -1,15 +1,43 @@
 # GASTROCOIN — TOKENOMICS Y ESTADO DE DISTRIBUCIÓN
 
-## Parámetros técnicos y registros históricos de Polygon Amoy
-- Nombre ERC-20 leído por RPC: GASTROCOIN.
-- Símbolo ERC-20 de la instancia: pendiente de revalidación por discrepancia documental.
-- Estándar: ERC-20.
-- Decimales leídos por RPC: 18.
-- Suministro total leído por RPC: 1.000.000.000 GASTROCOIN.
-- Red documentada para el despliegue existente: Polygon Amoy testnet, chain ID 80002.
-- Contrato registrado: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
+## Parámetros técnicos verificados en Polygon Amoy
+**Consulta de solo lectura:** 6 de diciembre de 2026, 07:46:55 UTC.  
+**Bloque de lectura:** 54720390.
 
-**Advertencia de consistencia:** el registro RPC histórico del 11–12 nov 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y totalSupply=1.000.000.000. Sin embargo, `GASTROCOIN-verificacion.json` contiene un constructor `ERC20("GASTROCOIN", "GASTRO")`, distinto del archivo Solidity actual. Por ello, el símbolo desplegado está pendiente de revalidación y reconciliación con el bytecode. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`, bloque 52604152.
+- Nombre ERC-20: GASTROCOIN.
+- Símbolo ERC-20: GASTROCOIN.
+- Estándar: ERC-20.
+- Decimales: 18.
+- Suministro total: 1.000.000.000 GASTROCOIN (1.000.000.000 × 10^18 unidades mínimas).
+- Chain ID: 80002 — Polygon Amoy testnet.
+- Contrato: `0xf876969b2cA284b7185e656A62b03ad27fDd235a`.
+- Bytecode consultado: 3.727 bytes.
+- Sourcify: `exact_match` (runtimeMatch `exact_match`), verificado el 11-nov-2026 21:16:37 UTC.
+- Transacción de despliegue: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`, bloque 52604152.
+- Receptor inicial (argumento del constructor): `0xda52fd5e7fef7b8d410da117c6bd5ba0b15f9ef4`.
+
+Registro: [Sourcify — contrato en Polygon Amoy](https://sourcify.dev/server/v2/contract/80002/0xf876969b2cA284b7185e656A62b03ad27fDd235a) · [Contrato en PolygonScan Amoy](https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a).
+
+## Conciliación de eventos y saldos on-chain
+
+Se consultaron los eventos ERC-20 `Transfer` desde el bloque de despliegue 52604152 hasta el bloque 54720292. Se encontraron tres eventos:
+
+| Bloque | Movimiento | Cantidad | Transacción |
+|---:|---|---:|---|
+| 52604152 | Emisión desde `0x000…0000` al receptor inicial `0xda52…f9ef4` | 1.000.000.000 | [Despliegue](https://amoy.polygonscan.com/tx/0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142) |
+| 52612119 | `0xda52…f9ef4` → `0xb974…00417` | 1 | [Transferencia](https://amoy.polygonscan.com/tx/0x6b3da38956ed38859b640ae6474892dd4c2b1140cac6dd9e933f5ea8441ae2f5) |
+| 54594429 | `0xda52…f9ef4` → `0x6707…31b4d` | 999.999.999 | [Transferencia](https://amoy.polygonscan.com/tx/0x05f977c38a4c8daad16f77990851318a183e26f56621c3bf0cd1eeac605b0c40) |
+
+**Balances consultados directamente con `balanceOf` en el bloque 54720390:**
+
+| Dirección titular on-chain | Saldo GASTROCOIN | Porcentaje del total |
+|---|---:|---:|
+| [`0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d`](https://amoy.polygonscan.com/address/0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d) | 999.999.999 | 99,9999999% |
+| [`0xb97403fcc539c6524c0bf922f507932640800417`](https://amoy.polygonscan.com/address/0xb97403fcc539c6524c0bf922f507932640800417) | 1 | 0,0000001% |
+| [`0xda52fd5e7fef7b8d410da117c6bd5ba0b15f9ef4`](https://amoy.polygonscan.com/address/0xda52fd5e7fef7b8d410da117c6bd5ba0b15f9ef4) — receptor inicial/desplegador | 0 | 0% |
+| **Total conciliado** | **1.000.000.000** | **100%** |
+
+La suma de los saldos consultados coincide exactamente con `totalSupply()`. Las direcciones se describen solo como titulares de tokens en cadena. No se ha verificado la identidad ni la relación de sus controladores con el fundador, equipo, tesorería, comunidad o terceros.
 
 ## Distribución propuesta — NO EJECUTADA
 La siguiente tabla es únicamente una propuesta histórica de planificación. No constituye asignación on-chain, titularidad separada, bloqueo, vesting, circulación ni compromiso definitivo.
@@ -25,14 +53,14 @@ La siguiente tabla es únicamente una propuesta histórica de planificación. No
 | **Total propuesto** | **100%** | **1.000.000.000** |
 
 ## Lo que indica el contrato fuente
-El contrato ERC-20 actualmente presente en el repositorio define un suministro fijo y acuña el suministro completo al titular inicial indicado durante el despliegue. No incorpora por sí mismo la distribución porcentual de la tabla anterior ni acredita contratos de vesting o bloqueo.
+El contrato ERC-20 define un suministro fijo y acuña el suministro completo al titular inicial indicado durante el despliegue. No incorpora por sí mismo la distribución porcentual de la tabla anterior ni acredita contratos de vesting o bloqueo.
 
 ## Datos no certificados
-- Suministro circulante: no determinado.
-- Distribución por direcciones: requiere lectura y conciliación on-chain.
+- Suministro circulante: no declarado; requiere metodología y clasificación de saldos.
+- Identidad/control de las direcciones titulares: no verificados.
 - Tokens bloqueados/vesting: no acreditados.
 - Asignación real a liquidez: no acreditada.
 - Dirección de tesorería: no confirmada.
 - Capitalización/valor de mercado: no aplicable sin mercado y circulación verificables.
 
-No presentar la tabla propuesta como tokenomics ejecutada. No afirmar tokens bloqueados, liquidez depositada, circulación definida o wallets asignadas sin transacciones y direcciones verificables.
+No presentar la tabla propuesta como tokenomics ejecutada. No afirmar tokens bloqueados, liquidez depositada, circulación definida o wallets asignadas sin pruebas adicionales. La conciliación anterior es de Polygon Amoy testnet, no de Polygon Mainnet.

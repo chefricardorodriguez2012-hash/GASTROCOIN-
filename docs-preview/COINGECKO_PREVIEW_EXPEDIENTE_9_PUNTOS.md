@@ -1,6 +1,6 @@
 # GASTROCOIN — EXPEDIENTE PREPARATORIO COINGECKO PREVIEW LISTING
 
-Versión 1.0 — 6 de diciembre de 2026  
+Versión 1.1 — 6 de diciembre de 2026  
 Responsable declarado: Ricardo Rodríguez  
 Estado: BORRADOR INTERNO — NO PRESENTADO  
 Modalidad objetivo: Preview Listing, no Active Listing.
@@ -66,7 +66,7 @@ El código fuente define un máximo de 1,000,000,000 y acuña el suministro comp
 - Mainnet y contrato de producción: pendientes.
 No hacer despliegues, pools, provisión de liquidez ni transacciones durante diciembre de 2026 conforme a la instrucción operativa vigente.
 
-**Bloqueo de elegibilidad:** la guía actual de CoinGecko para Preview Listing solicita anuncios oficiales verificables que indiquen fecha y hora del TGE. El formulario contempla “Yet to be Confirmed”, pero esto no sustituye los anuncios verificables exigidos por la guía. Preparar el expediente sí; enviar ahora una solicitud incompleta no.
+**Bloqueo actual de presentación:** la guía oficial de Preview Listing (actualizada el 23 de noviembre de 2026) solicita enlaces de anuncios oficiales verificables que confirmen la fecha y hora programadas del TGE, además de prueba pública de que el equipo presentó la solicitud. El formulario permite marcar “Yet to be Confirmed” si la fecha/hora exacta aún no está confirmada; aun así, la guía pide enlaces verificables del anuncio del TGE. No existe hoy un anuncio de TGE confirmado en la documentación revisada. Por tanto, el paquete documental puede prepararse, pero no debe afirmarse que ya cumple el requisito de anuncios ni enviarse hasta resolverlo con CoinGecko o contar con el anuncio verificable. La guía también pide información de exchanges para el día del TGE; si no hay exchange confirmado, indica que se puede usar un exchange como marcador y una URL general en el campo de trading, sin que eso equivalga a un acuerdo o listado confirmado.
 
 ## 8. Verificación pública de titularidad
 Borrador — NO PUBLICAR TODAVÍA:
@@ -111,3 +111,37 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 - Metodología: https://www.coingecko.com/en/methodology
 
 **Conclusión:** expediente preparatorio creado; no se ha enviado solicitud, no existe Request ID y no hay aprobación de CoinGecko.
+
+## 10. Matriz de preparación y evidencias (revisión 6-dic-2026)
+
+| Área | Estado comprobado en la revisión | Evidencia/acción necesaria |
+|---|---|---|
+| Web del proyecto | Existe sitio GitHub Pages y repositorio público | Comprobar en navegador móvil/escritorio, enlaces, carga de imágenes y coherencia de contenido antes de enviar |
+| Identidad del token | La fuente Solidity actual declara GASTROCOIN/GASTROCOIN | Leer getters de la instancia Amoy; no trasladar automáticamente los valores de la fuente a la instancia desplegada |
+| Red/contrato | Dirección registrada en Polygon Amoy, chain ID 80002 | Guardar evidencia directa del explorador y confirmar código verificado y transacción de creación |
+| Suministro | La fuente define MAX_SUPPLY = 1.000.000.000 × 10^18 y acuña al titular inicial | Leer totalSupply() y conciliar balances/eventos de la instancia desplegada |
+| Circulación | No determinada | Preparar conciliación de holders, saldos, vesting y cualquier bloqueo; no declarar circulación por diferencia sin metodología/evidencia |
+| Asignación | Tabla porcentual histórica no ejecutada | Aprobar una tokenomics final y respaldar cada wallet/asignación con direcciones y pruebas; o retirar la tabla si no está aprobada |
+| Vesting/tesorería | Hay contratos fuente separados | No afirmar despliegue, financiación, bloqueo ni vesting sin direcciones y eventos verificables |
+| Seguridad | No hay auditoría independiente acreditada | Presentar claramente “no auditado” hasta disponer de informe externo |
+| Canales | X enlazado desde la web; Facebook no enlazado en la página principal revisada; Telegram/email no confirmados | Confirmar titularidad y enlaces oficiales; no inventar perfiles/contactos |
+| TGE | Sin fecha/hora ni anuncio verificable | Requisito pendiente crítico para Preview según guía actual |
+| Exchanges | Ningún mercado/acuerdo confirmado en el expediente | No inventar exchange ni par; usar placeholder solo como lo indica el formulario y explicarlo sin inducir a error |
+| Verificación pública | No publicada | Preparar post desde cuenta oficial enlazada al sitio; publicar solo cuando el equipo decida presentar |
+| Solicitud | No enviada; sin Request ID | Enviar una sola vez tras cerrar los requisitos y guardar confirmación/ID |
+
+## 11. Paquete de envío que debe quedar preparado
+
+- Logo cuadrado final, nítido y de alta resolución, con versión transparente y sin elementos cortados.
+- Descripción institucional en inglés y español, sin promesas de precio, rendimiento ni utilidad no implementada.
+- URL de la web, repositorio y documentación pública.
+- Red y dirección exacta con captura/enlace del explorador; getters leídos en cadena.
+- Nombre, símbolo, decimales, total supply y explicación de la circulación respaldados por datos on-chain.
+- Tokenomics final: asignaciones aprobadas, wallets, vesting/bloqueos demostrables y saldo no asignado; o declaración explícita de que aún no existe distribución ejecutada.
+- Canales oficiales enlazados entre sí y contacto de equipo confirmado.
+- Anuncio oficial verificable del TGE con fecha/hora UTC, cuando se defina.
+- Datos del exchange y par de negociación, si están confirmados; no inventar.
+- Post público de verificación desde una cuenta enlazada al sitio, y luego el Request ID exacto en respuesta al mismo post.
+- Formulario completado una sola vez y copia del correo de confirmación.
+
+**Criterio de salida:** “listo para presentar” solo cuando no existan contradicciones entre web, repositorio, contrato y formulario, y estén disponibles los enlaces verificables exigidos para el tipo de Preview Listing. La preparación documental por sí sola no significa elegibilidad ni aprobación.

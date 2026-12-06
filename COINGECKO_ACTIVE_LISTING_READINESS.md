@@ -8,8 +8,8 @@
 **Current contract:** 0xf876969b2cA284b7185e656A62b03ad27fDd235a  
 **Maximum supply constant in current source:** 1,000,000,000 tokens  
 **Decimals in current source implementation:** 18  
-**Deployed instance getters (name, symbol, decimals, totalSupply):** not independently read and recorded in this review  
-**Deployment block:** 52604152 (previously recorded; re-check against the explorer before external use)  
+**Deployed instance getters (name, symbol, decimals, totalSupply):** historical read-only RPC records dated 11–12 Nov 2026 report GASTROCOIN / GASTROCOIN / 18 / 1,000,000,000  
+**Deployment block:** 52604152; deployment transaction `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` (re-check against explorer before external use)  
 **Source verification:** A verification artifact is present in the repository and prior project records report verification on Polygon Amoy; its exact match to the deployed bytecode, compiler version and settings has not yet been independently reconciled in this review.
 
 > IMPORTANT: This is a testnet deployment. It is not a Polygon Mainnet token and must not be represented as a live, publicly tradable asset. Do not submit this Amoy contract as though it were the production/mainnet contract.

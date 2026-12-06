@@ -1,36 +1,29 @@
-# FICHA OFICIAL - GASTROCOIN
+# FICHA OFICIAL — GASTROCOIN
 
-Nombre: GASTROCOIN
-Ticker: GASTRO (por confirmar)
-Categoría: Proyecto de activo digital
-Fundador: Ricardo Rodríguez
-Sitio web:
-https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
+Estado: proyecto en desarrollo; implementación documentada en testnet.  
+Responsable/fundador declarado: Ricardo Rodríguez.  
+Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
-Suministro máximo previsto:
-1.000.000.000 tokens.
+## Identidad del activo
+- Nombre: GASTROCOIN.
+- Símbolo: GASTRO según el código fuente Solidity actualmente publicado en este repositorio. Confirmar directamente mediante symbol() en el contrato desplegado antes de cualquier presentación.
+- Estándar: ERC-20.
+- Decimales: 18 según la implementación fuente.
+- Suministro máximo definido en el código fuente: 1.000.000.000 tokens.
 
-Blockchain de prototipo:
-Polygon Amoy.
+## Implementación documentada
+- Red: Polygon Amoy — TESTNET.
+- Chain ID: 80002.
+- Contrato registrado: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
+- Explorador: https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a
+- Mainnet/contrato de producción: no confirmado.
+- TGE: no definido.
+- Mercado/exchange activo: no acreditado.
+- Suministro circulante: no determinado con evidencia suficiente.
+- Auditoría independiente: no acreditada.
 
-Contrato de producción:
-PENDIENTE DE VERIFICACIÓN.
+## Descripción
+GASTROCOIN es un proyecto que busca desarrollar un ecosistema digital vinculado al sector gastronómico y la innovación blockchain, con documentación pública y divulgación transparente de sus características técnicas.
 
-Contrato de testnet:
-PENDIENTE DE CONFIRMAR.
-
-Dirección oficial de tesorería:
-PENDIENTE DE VERIFICACIÓN.
-
-Estado de mercado:
-No declarar disponibilidad comercial sin evidencia.
-
-Descripción:
-GASTROCOIN es un proyecto que busca desarrollar
-un ecosistema digital vinculado al sector gastronómico,
-con documentación pública y tecnología blockchain.
-
-IMPORTANTE:
-Los datos de red, contrato, suministro y distribución
-deben contrastarse con el contrato desplegado antes
-de presentar una solicitud de listado.
+## Advertencia
+Polygon Amoy es una red de pruebas y no equivale a Polygon Mainnet. La dirección indicada no debe presentarse como contrato de producción. La distribución porcentual publicada en documentos de planificación no demuestra asignaciones ejecutadas, bloqueos ni circulación. Antes de una solicitud externa, verificar directamente name(), symbol(), decimals() y totalSupply() en la dirección y red indicadas.

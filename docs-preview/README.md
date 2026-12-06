@@ -4,7 +4,7 @@ Proyecto de ecosistema digital relacionado con gastronomía, tecnología blockch
 
 ## Identidad
 Nombre: GASTROCOIN  
-Símbolo declarado en el código fuente actual: GASTROCOIN. El símbolo de la instancia ya desplegada en Amoy debe confirmarse mediante lectura directa de symbol(); los cambios de fuente no modifican un contrato existente.  
+Símbolo leído históricamente en la instancia Amoy: GASTROCOIN (RPC de solo lectura, 11–12 nov 2026). Los cambios de fuente no modifican contratos existentes; repetir la lectura antes de presentar.  
 Fundador y director declarado: Ricardo Rodríguez.  
 Web oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
@@ -25,6 +25,9 @@ Suministro máximo definido en el código fuente: 1.000.000.000 unidades. El con
 
 ## Estado
 Preparación documental para una posible solicitud CoinGecko Preview Listing. TGE todavía no definido. No implica aprobación, listado ni negociación activa.
+
+## Ecosistema
+GASTRO WALLET es el prototipo complementario de billetera digital; su relación y estado se describen en `docs/ECOSISTEMA_GASTROCOIN_GASTRO_WALLET.md`. No hay URL pública de producción verificada.
 
 ## Documentación
 Consultar INDICE.md, COINGECKO_PREVIEW_EXPEDIENTE_9_PUNTOS.md y COINGECKO_SUBMISSION_PACK_EN.md. El paquete en inglés es un borrador interno, no una solicitud enviada ni un anuncio de TGE.

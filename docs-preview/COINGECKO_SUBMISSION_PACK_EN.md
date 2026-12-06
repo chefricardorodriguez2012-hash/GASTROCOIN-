@@ -46,16 +46,16 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Chain ID | 80002 |
 | Recorded testnet address | 0xf876969b2cA284b7185e656A62b03ad27fDd235a |
 | Production/mainnet contract | Not confirmed |
-| Deployed instance name | Direct read-only RPC check on 6 Dec 2026, block 54720390: GASTROCOIN |
-| Deployed instance symbol | Direct read-only RPC check on 6 Dec 2026, block 54720390: GASTROCOIN |
-| Deployed instance decimals | 18 — direct read-only RPC check on 6 Dec 2026, block 54720390 |
-| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — direct read-only RPC check on 6 Dec 2026, block 54720390 |
+| Deployed instance name | Direct read-only RPC check on 6 Dec 2026, block 54720841: GASTROCOIN |
+| Deployed instance symbol | Direct read-only RPC check on 6 Dec 2026, block 54720841: GASTROCOIN |
+| Deployed instance decimals | 18 — direct read-only RPC check on 6 Dec 2026, block 54720841 |
+| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — direct read-only RPC check on 6 Dec 2026, block 54720841 |
 | Deployment transaction / block | `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` / 52604152 |
 | Circulating supply | Not established |
 | Active trading market | Not established |
 | Independent security audit | Not evidenced |
 
-**Current evidence:** direct Amoy RPC reads on 6 December 2026 at block 54720390 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18, totalSupply=1,000,000,000 × 10^18 and runtime bytecode length 3,727 bytes. Sourcify reports `exact_match` for creation and runtime bytecode (verified 11 November 2026). The repository verification JSON was aligned with the current Solidity source on 6 December 2026. Current holder balances and Transfer history are reconciled in `docs-preview/docs/tokenomics/TOKENOMICS.md`.
+**Current evidence:** direct Amoy RPC reads on 6 December 2026 at block 54720841 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18, totalSupply=1,000,000,000 × 10^18 and runtime bytecode length 3,727 bytes. Sourcify reports `exact_match` for creation and runtime bytecode (verified 11 November 2026). The repository verification JSON was aligned with the current Solidity source on 6 December 2026. Current holder balances and Transfer history are reconciled in `docs-preview/docs/tokenomics/TOKENOMICS.md`.
 
 ## 5. Tokenomics disclosure
 
@@ -123,7 +123,7 @@ Do not submit unconfirmed social accounts or invented contact details. CoinGecko
 
 Do not submit until the following are resolved or CoinGecko Support has explicitly clarified the applicable requirement:
 
-- [x] Direct Amoy RPC getter reads repeated on 6 December 2026 (block 54720390).
+- [x] Direct Amoy RPC getter reads repeated on 6 December 2026 (block 54720841).
 - [x] Sourcify reports exact creation/runtime match for the deployed address.
 - [x] Repository verification JSON constructor symbol aligned with current Solidity source.
 - [x] Transfer events and current holder balances reconciled; see tokenomics evidence.

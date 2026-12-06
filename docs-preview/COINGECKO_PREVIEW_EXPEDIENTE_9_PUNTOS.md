@@ -182,6 +182,6 @@ Se creó el documento complementario **COINGECKO_SUBMISSION_PACK_EN.md**, que co
 
 Enlace: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/COINGECKO_SUBMISSION_PACK_EN.md
 
-También se actualizó `docs-preview/README.md` para reflejar la lectura histórica RPC de la identidad del contrato Amoy. Se añadieron secciones públicas en el sitio sobre tokenómica y GASTRO WALLET, y se documentaron el origen y propósito del proyecto.
+También se actualizó `docs-preview/README.md` para advertir la discrepancia entre el registro RPC histórico y el artefacto de verificación del contrato. Se añadieron secciones públicas en el sitio sobre tokenómica y GASTRO WALLET, y se documentaron el origen y propósito del proyecto.
 
 **No se ha publicado ninguna comunicación en redes, no se ha enviado consulta a CoinGecko, no se ha enviado solicitud y no se ha realizado ninguna operación blockchain.**

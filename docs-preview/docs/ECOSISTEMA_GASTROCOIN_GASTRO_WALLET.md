@@ -28,11 +28,11 @@ No se afirma que la billetera sea custodial: el diseño previsto mantiene la gen
 - Contrato: `0xf876969b2cA284b7185e656A62b03ad27fDd235a`.
 - Explorador: https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a
 - Nombre leído de la instancia: GASTROCOIN.
-- Símbolo leído de la instancia: GASTROCOIN.
+- Símbolo de la instancia: pendiente de revalidación por discrepancia entre el registro RPC histórico y el artefacto de código verificado.
 - Decimales leídos: 18.
 - Suministro total leído: 1,000,000,000 GASTROCOIN.
 
-**Evidencia histórica de lectura RPC:** consulta de solo lectura registrada el 11 de noviembre de 2026, en Polygon Amoy, con confirmación adicional de símbolo, decimales y suministro el 12 de noviembre de 2026. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque registrado: `52604152`. La transacción de despliegue no es una transacción de lanzamiento en mainnet. La ficha debe volver a contrastarse con el explorador antes de cualquier solicitud externa.
+**Evidencia histórica y discrepancia:** consulta RPC de solo lectura registrada el 11–12 de noviembre de 2026 reportó name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 y suministro=1.000.000.000. Sin embargo, el artefacto `GASTROCOIN-verificacion.json` incluye un constructor con símbolo `GASTRO`, mientras que el Solidity actual usa `GASTROCOIN`. El símbolo desplegado no se considera confirmado hasta repetir `symbol()` y reconciliar el bytecode. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque registrado: `52604152`. La transacción de despliegue no es una transacción de lanzamiento en mainnet. La ficha debe volver a contrastarse con el explorador antes de cualquier solicitud externa.
 
 ## 4. Tokenomics: qué está implementado y qué no
 

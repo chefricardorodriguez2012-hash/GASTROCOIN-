@@ -11,7 +11,7 @@ import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 contract GastroCoin is ERC20 {
     uint256 public constant MAX_SUPPLY = 1_000_000_000 * 10 ** 18;
 
-    constructor(address initialHolder) ERC20("GASTROCOIN", "GASTRO") {
+    constructor(address initialHolder) ERC20("GASTROCOIN", "GASTROCOIN") {
         require(initialHolder != address(0), "Invalid initial holder");
         _mint(initialHolder, MAX_SUPPLY);
     }

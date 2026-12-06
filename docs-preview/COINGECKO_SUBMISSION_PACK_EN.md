@@ -46,20 +46,20 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Chain ID | 80002 |
 | Recorded testnet address | 0xf876969b2cA284b7185e656A62b03ad27fDd235a |
 | Production/mainnet contract | Not confirmed |
-| Deployed instance name | Historical read-only RPC record: GASTROCOIN; recheck before submission |
-| Deployed instance symbol | Historical RPC record: GASTROCOIN; current repository verification input now matches source (`GASTROCOIN`); fresh RPC read still required before submission |
-| Deployed instance decimals | 18 — historical read-only RPC record (12 Nov 2026); recheck before submission |
-| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — historical read-only RPC record (11–12 Nov 2026); recheck before submission |
+| Deployed instance name | Direct read-only RPC check on 6 Dec 2026, block 54720390: GASTROCOIN |
+| Deployed instance symbol | Direct read-only RPC check on 6 Dec 2026, block 54720390: GASTROCOIN |
+| Deployed instance decimals | 18 — direct read-only RPC check on 6 Dec 2026, block 54720390 |
+| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — direct read-only RPC check on 6 Dec 2026, block 54720390 |
 | Deployment transaction / block | `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` / 52604152 |
 | Circulating supply | Not established |
 | Active trading market | Not established |
 | Independent security audit | Not evidenced |
 
-**Evidence status:** historical read-only RPC records from 11–12 November 2026 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. On 6 December 2026, the repository verification input `GASTROCOIN-verificacion.json` was corrected and now contains the same `GASTROCOIN` constructor symbol as `contracts/GastroCoin.sol`. This resolves the repository-file mismatch, but it does not independently prove that the deployed bytecode matches the current source or replace a fresh read of `name()`, `symbol()`, `decimals()` and `totalSupply()` from the Amoy RPC. Keep the fresh RPC/bytecode reconciliation gate open until those checks are repeated.
+**Current evidence:** direct Amoy RPC reads on 6 December 2026 at block 54720390 report name=GASTROCOIN, symbol=GASTROCOIN, decimals=18, totalSupply=1,000,000,000 × 10^18 and runtime bytecode length 3,727 bytes. Sourcify reports `exact_match` for creation and runtime bytecode (verified 11 November 2026). The repository verification JSON was aligned with the current Solidity source on 6 December 2026. Current holder balances and Transfer history are reconciled in `docs-preview/docs/tokenomics/TOKENOMICS.md`.
 
 ## 5. Tokenomics disclosure
 
-The current token contract source defines a fixed maximum supply and mints the initial supply to the address supplied at deployment. It does not implement the proposed allocation table as separate on-chain allocations. The historical percentages in the tokenomics document are planning proposals only; they do not establish executed allocations, separate wallets, vesting, locks, liquidity, or circulating supply.
+The current token contract source defines a fixed maximum supply and mints the initial supply to the address supplied at deployment. Current direct balance reads and Transfer events reconcile 999,999,999 GASTROCOIN at 0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d and 1 GASTROCOIN at 0xb97403fcc539c6524c0bf922f507932640800417, with 0 at the initial deployer/receptor. Wallet identities are not verified. The proposed allocation table remains planning only; circulating supply, vesting, locks and liquidity are not established.
 
 For the application, disclose only verified on-chain supply and distribution data. If the supply and circulating supply cannot yet be reconciled, state that clearly rather than estimating.
 
@@ -123,15 +123,16 @@ Do not submit unconfirmed social accounts or invented contact details. CoinGecko
 
 Do not submit until the following are resolved or CoinGecko Support has explicitly clarified the applicable requirement:
 
-- [x] Historical read-only RPC getter records exist for the exact Amoy address.
-- [x] Align the repository verification input constructor symbol with current Solidity source (`GASTROCOIN`) on 6 December 2026.
-- [ ] Repeat direct Amoy RPC getter reads and reconcile deployed bytecode/source before submission.
+- [x] Direct Amoy RPC getter reads repeated on 6 December 2026 (block 54720390).
+- [x] Sourcify reports exact creation/runtime match for the deployed address.
+- [x] Repository verification JSON constructor symbol aligned with current Solidity source.
+- [x] Transfer events and current holder balances reconciled; see tokenomics evidence.
 - [ ] Reconcile deployment metadata and source-verification artifact with the deployed bytecode/compiler settings.
 - [ ] Confirm the official website loads reliably and its links, project purpose, team/contact and social profiles are complete.
 - [ ] Confirm ownership and website linkage of official social accounts.
 - [ ] Confirm how CoinGecko expects a Preview applicant with no scheduled TGE announcement to satisfy the announcement-link requirement.
 - [ ] Confirm the exchange placeholder procedure for a project with no exchange selected; do not imply a partnership.
-- [ ] Reconcile total supply, holder balances, distribution and circulating supply, or explicitly disclose what remains unknown.
+- [x] Reconcile total supply and holder balances; do not claim circulating supply because wallet identity/classification and lock status are not established.
 - [ ] Approve the final public verification post and publish it from the linked official account.
 - [ ] Complete one application only, save the confirmation email and Request ID, then reply to the original verification post with that exact ID.
 

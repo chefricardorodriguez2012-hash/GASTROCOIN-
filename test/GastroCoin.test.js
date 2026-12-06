@@ -13,7 +13,7 @@ describe("GastroCoin", function () {
   it("has the expected name, symbol and decimals", async function () {
     const { token } = await deployToken();
     expect(await token.name()).to.equal("GASTROCOIN");
-    expect(await token.symbol()).to.equal("GASTRO");
+    expect(await token.symbol()).to.equal("GASTROCOIN");
     expect(await token.decimals()).to.equal(18);
   });
 

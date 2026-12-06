@@ -5,11 +5,11 @@ Responsable/fundador declarado: Ricardo Rodríguez.
 Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
 ## Identidad del activo
-- Nombre: GASTROCOIN.
-- Símbolo: GASTRO según el código fuente Solidity actualmente publicado en este repositorio. Confirmar directamente mediante symbol() en el contrato desplegado antes de cualquier presentación.
+- Nombre ERC-20: GASTROCOIN.
+- Símbolo ERC-20 en el código fuente actualizado: GASTROCOIN.
 - Estándar: ERC-20.
 - Decimales: 18 según la implementación fuente.
-- Suministro máximo definido en el código fuente: 1.000.000.000 tokens.
+- Suministro máximo definido por el código fuente: 1.000.000.000 tokens.
 
 ## Implementación documentada
 - Red: Polygon Amoy — TESTNET.
@@ -25,5 +25,5 @@ Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 ## Descripción
 GASTROCOIN es un proyecto que busca desarrollar un ecosistema digital vinculado al sector gastronómico y la innovación blockchain, con documentación pública y divulgación transparente de sus características técnicas.
 
-## Advertencia
-Polygon Amoy es una red de pruebas y no equivale a Polygon Mainnet. La dirección indicada no debe presentarse como contrato de producción. La distribución porcentual publicada en documentos de planificación no demuestra asignaciones ejecutadas, bloqueos ni circulación. Antes de una solicitud externa, verificar directamente name(), symbol(), decimals() y totalSupply() en la dirección y red indicadas.
+## Advertencia importante sobre el contrato desplegado
+El cambio de nombre y símbolo en `contracts/GastroCoin.sol` actualiza el código fuente del repositorio para futuras compilaciones/despliegues. **No modifica el contrato que ya está desplegado** en Polygon Amoy en la dirección indicada. El nombre y símbolo efectivos de ese contrato existente solo cambian mediante un nuevo despliegue (o mecanismos que el propio contrato soporte; este ERC-20 no ofrece esa función). Por tanto, antes de una solicitud externa, consultar directamente name(), symbol(), decimals() y totalSupply() en la dirección registrada. No presentar el contrato actual como si ya tuviera el nuevo símbolo hasta comprobarlo.

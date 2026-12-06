@@ -1,15 +1,16 @@
 # CENTRO DOCUMENTAL GASTROCOIN
 
-1. README.md
-2. docs/FICHA_OFICIAL.md
-3. docs/empresa/PRESENTACION_INSTITUCIONAL.md
-4. docs/tokenomics/TOKENOMICS.md
-5. docs/tecnicos/ARQUITECTURA.md
-6. docs/seguridad/SEGURIDAD.md
-7. docs/listings/COINGECKO.md
-8. docs/listings/COINMARKETCAP.md
-9. docs/legal/AVISO.md
-10. web/ENLACES.md
-11. redes-sociales/PUBLICACIONES.md
-12. registros/SEGUIMIENTO.md
-13. solicitudes/DATOS_PENDIENTES.md
+1. COINGECKO_PREVIEW_EXPEDIENTE_9_PUNTOS.md
+2. README.md
+3. docs/FICHA_OFICIAL.md
+4. docs/empresa/PRESENTACION_INSTITUCIONAL.md
+5. docs/tokenomics/TOKENOMICS.md
+6. docs/tecnicos/ARQUITECTURA.md
+7. docs/seguridad/SEGURIDAD.md
+8. docs/listings/COINGECKO.md
+9. docs/listings/COINMARKETCAP.md
+10. docs/legal/AVISO.md
+11. web/ENLACES.md
+12. redes-sociales/PUBLICACIONES.md
+
+El expediente de CoinGecko es un borrador interno. No presentar hasta completar los requisitos pendientes descritos en él.

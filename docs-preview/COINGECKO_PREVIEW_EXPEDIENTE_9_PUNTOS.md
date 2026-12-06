@@ -42,7 +42,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 Antes de presentar, leer name(), symbol(), decimals() y totalSupply() directamente en la dirección exacta y alinear todos los documentos con esos resultados. No modificar ni desplegar contratos como parte de esta preparación.
 
 ## 4. Explorador y evidencia técnica
-La dirección registrada corresponde a Polygon Amoy testnet. Guardar evidencia fechada del explorador y comprobar estado del contrato, código publicado, getters, titular inicial y eventos. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o distribución sin pruebas.
+La dirección registrada corresponde a Polygon Amoy testnet. Hay registros históricos de consulta RPC de solo lectura (11–12 nov 2026) para name(), symbol(), decimals() y totalSupply(), que reportan GASTROCOIN, GASTROCOIN, 18 y 1.000.000.000. Repetir la lectura y guardar evidencia fechada actual; comprobar también el código publicado, titular inicial y eventos. La presencia en un explorador testnet no prueba cotización, mercado activo ni despliegue en mainnet. No declarar auditoría, bloqueo o distribución sin pruebas.
 
 ## 5. Equipo, web y canales
 - Fundador/responsable declarado: Ricardo Rodríguez.
@@ -118,9 +118,9 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 | Área | Estado comprobado en la revisión | Evidencia/acción necesaria |
 |---|---|---|
 | Web del proyecto | Existe sitio GitHub Pages y repositorio público | Comprobar en navegador móvil/escritorio, enlaces, carga de imágenes y coherencia de contenido antes de enviar |
-| Identidad del token | La fuente Solidity actual declara GASTROCOIN/GASTROCOIN | Leer getters de la instancia Amoy; no trasladar automáticamente los valores de la fuente a la instancia desplegada |
+| Identidad del token | Getters históricos de la instancia Amoy: GASTROCOIN/GASTROCOIN, 18 decimales | Repetir lectura RPC y guardar evidencia actual antes de presentar |
 | Red/contrato | Dirección registrada en Polygon Amoy, chain ID 80002 | Guardar evidencia directa del explorador y confirmar código verificado y transacción de creación |
-| Suministro | La fuente define MAX_SUPPLY = 1.000.000.000 × 10^18 y acuña al titular inicial | Leer totalSupply() y conciliar balances/eventos de la instancia desplegada |
+| Suministro | totalSupply() histórico leído: 1.000.000.000 GASTROCOIN; contrato fuente acuña el total al titular inicial | Repetir lectura y conciliar balances/eventos de la instancia desplegada |
 | Circulación | No determinada | Preparar conciliación de holders, saldos, vesting y cualquier bloqueo; no declarar circulación por diferencia sin metodología/evidencia |
 | Asignación | Tabla porcentual histórica no ejecutada | Aprobar una tokenomics final y respaldar cada wallet/asignación con direcciones y pruebas; o retirar la tabla si no está aprobada |
 | Vesting/tesorería | Hay contratos fuente separados | No afirmar despliegue, financiación, bloqueo ni vesting sin direcciones y eventos verificables |
@@ -163,7 +163,7 @@ La ejecución de GitHub Actions asociada al commit `abe07088542bc2a3da7631c48bc6
 
 ## 13. Decisión de presentación responsable
 
-El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la lectura de los getters del contrato Amoy, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
+El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la repetición y archivo de evidencia actual de los getters Amoy, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
 
 No se anunciará ni publicará una fecha de TGE, exchange, mercado, liquidez, contrato de producción o distribución que no haya sido confirmada por el responsable del proyecto y respaldada por evidencia. La prioridad es entregar información completa, coherente y comprobable, no maximizar la velocidad a costa de credibilidad.
 
@@ -181,6 +181,6 @@ Se creó el documento complementario **COINGECKO_SUBMISSION_PACK_EN.md**, que co
 
 Enlace: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/COINGECKO_SUBMISSION_PACK_EN.md
 
-También se corrigió `docs-preview/README.md`, que contenía un símbolo obsoleto (“GASTRO”), para distinguir el símbolo de la fuente actual del símbolo real aún pendiente de lectura en la instancia desplegada. Se ajustó `COINGECKO_ACTIVE_LISTING_READINESS.md` para no presentar los valores de la fuente como getters confirmados del contrato desplegado.
+También se actualizó `docs-preview/README.md` para reflejar la lectura histórica RPC de la identidad del contrato Amoy. Se añadieron secciones públicas en el sitio sobre tokenómica y GASTRO WALLET, y se documentaron el origen y propósito del proyecto.
 
 **No se ha publicado ninguna comunicación en redes, no se ha enviado consulta a CoinGecko, no se ha enviado solicitud y no se ha realizado ninguna operación blockchain.**

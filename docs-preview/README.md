@@ -1,33 +1,31 @@
 # GASTROCOIN
 
-Proyecto de ecosistema digital relacionado con gastronomía,
-tecnología blockchain y activos digitales.
+Proyecto en desarrollo que explora la conexión entre gastronomía, emprendimiento y tecnología blockchain.
 
-## Identidad
-Nombre: GASTROCOIN
-Símbolo propuesto: GASTRO
-Fundador y director: Ricardo Rodríguez
-Web oficial:
-https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
+## Identidad comprobada
 
-## Objetivo
-Desarrollar un ecosistema digital transparente,
-documentado y verificable.
+- Nombre: GASTROCOIN
+- Símbolo on-chain: GASTROCOIN
+- Fundador y director: Chef Ricardo Rodríguez
+- Web oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
 ## Red de desarrollo
-Polygon Amoy (testnet) - prototipo técnico.
 
-## Suministro
-Suministro máximo previsto: 1.000.000.000 GASTRO.
+- Polygon Amoy testnet
+- Chain ID: 80002
+- Contrato de pruebas: 0xf876969b2cA284b7185e656A62b03ad27fDd235a
+- Decimales: 18
+- Suministro total/máximo: 1.000.000.000 GASTROCOIN
+- Verificación Sourcify: exact_match en creación y runtime.
 
 ## Estado
-Preparación de documentación y ficha Preview.
-No implica aprobación ni listado en exchanges.
 
-## Directorios
-- docs: documentación oficial
-- assets: identidad visual
-- redes-sociales: publicaciones
-- web: información del sitio
-- solicitudes: expedientes de listados
-- registros: seguimiento del proyecto
+El contrato actual es de testnet. No equivale a un despliegue en Polygon Mainnet, no demuestra que exista un mercado y no implica aprobación o listado en CoinGecko ni en otro servicio.
+
+## Documentación
+
+- `docs/`: documentación institucional, técnica y de tokenomics.
+- `redes-sociales/`: borradores de publicaciones.
+- `web/`: referencias de la web del proyecto.
+
+Toda asignación de tokens que no esté demostrada on-chain debe identificarse como propuesta, no como distribución ejecutada.

@@ -6,16 +6,18 @@ Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
 ## Identidad del activo
 - Nombre ERC-20: GASTROCOIN.
-- Símbolo ERC-20 en el código fuente actualizado: GASTROCOIN.
+- Símbolo ERC-20 leído en la instancia desplegada: GASTROCOIN.
 - Estándar: ERC-20.
-- Decimales: 18 según la implementación fuente.
-- Suministro máximo definido por el código fuente: 1.000.000.000 tokens.
+- Decimales leídos en la instancia: 18.
+- Suministro total leído en la instancia: 1.000.000.000 GASTROCOIN.
 
 ## Implementación documentada
 - Red: Polygon Amoy — TESTNET.
 - Chain ID: 80002.
 - Contrato registrado: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
 - Explorador: https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a
+- Nombre/símbolo/decimales/suministro total: leídos por RPC de solo lectura el 11–12 de noviembre de 2026: GASTROCOIN / GASTROCOIN / 18 / 1.000.000.000.
+- Transacción de despliegue registrada: https://amoy.polygonscan.com/tx/0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142 (bloque 52604152).
 - Mainnet/contrato de producción: no confirmado.
 - TGE: no definido.
 - Mercado/exchange activo: no acreditado.
@@ -25,5 +27,5 @@ Sitio oficial: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 ## Descripción
 GASTROCOIN es un proyecto que busca desarrollar un ecosistema digital vinculado al sector gastronómico y la innovación blockchain, con documentación pública y divulgación transparente de sus características técnicas.
 
-## Advertencia importante sobre el contrato desplegado
-El cambio de nombre y símbolo en `contracts/GastroCoin.sol` actualiza el código fuente del repositorio para futuras compilaciones/despliegues. **No modifica el contrato que ya está desplegado** en Polygon Amoy en la dirección indicada. El nombre y símbolo efectivos de ese contrato existente solo cambian mediante un nuevo despliegue (o mecanismos que el propio contrato soporte; este ERC-20 no ofrece esa función). Por tanto, antes de una solicitud externa, consultar directamente name(), symbol(), decimals() y totalSupply() en la dirección registrada. No presentar el contrato actual como si ya tuviera el nuevo símbolo hasta comprobarlo.
+## Nota de consistencia entre fuente e instancia desplegada
+El cambio del archivo Solidity no modifica contratos ya desplegados. En este caso, los valores de la instancia Amoy se leyeron por RPC de solo lectura el 11–12 de noviembre de 2026 y coinciden con la identidad documentada: `name()` = GASTROCOIN, `symbol()` = GASTROCOIN, `decimals()` = 18 y `totalSupply()` = 1.000.000.000 × 10^18 unidades base. Repetir la lectura y guardar evidencia fechada antes de cualquier solicitud externa.

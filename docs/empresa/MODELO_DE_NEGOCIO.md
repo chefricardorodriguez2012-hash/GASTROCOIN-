@@ -3,8 +3,7 @@
 ### Documento de trabajo
 
 ### 1. PROPUESTA DE VALOR
-Integrar gastronomía, comercio y tecnología
-blockchain en un ecosistema digital.
+Explorar la integración de gastronomía, comercio y tecnología blockchain en un ecosistema digital, sujeto a validación técnica, comercial y legal.
 
 ### 2. PARTICIPANTES
 - Restaurantes.
@@ -22,12 +21,9 @@ blockchain en un ecosistema digital.
 - Alianzas comerciales.
 
 ### 4. GASTROCOIN
-Token ERC-20 de suministro fijo previsto
-de 1.000 millones de unidades.
+Token ERC-20 con nombre y símbolo on-chain GASTROCOIN y suministro total/máximo comprobado de 1.000.000.000 unidades.
 
-La red Polygon Amoy se utiliza para pruebas.
-No debe confundirse la red de pruebas con
-un lanzamiento comercial en red principal.
+El contrato existente está en Polygon Amoy testnet, chain ID 80002. No debe confundirse con un despliegue comercial en Mainnet. El contrato de pruebas no demuestra que existan mercado, liquidez ni distribución de tokenomics.
 
 ### 5. POSIBLES FUENTES DE INGRESOS
 Sujetas a validación comercial y legal:
@@ -45,6 +41,4 @@ Sujetas a validación comercial y legal:
 6. Expansión internacional.
 
 ### 7. PRINCIPIO FUNDAMENTAL
-El crecimiento del proyecto debe apoyarse
-en utilidad, transparencia, seguridad
-y sostenibilidad.
+El crecimiento del proyecto debe apoyarse en utilidad, transparencia, seguridad y sostenibilidad.

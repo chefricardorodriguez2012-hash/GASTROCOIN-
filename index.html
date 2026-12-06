@@ -3,9 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080604">
-<link rel="icon" type="image/svg+xml" href="assets/gastrocoin-logo.svg?v=20261206c">
-<link rel="apple-touch-icon" href="assets/gastrocoin-logo.svg?v=20261206c">
+<meta name="theme-color" content="#061a3b">
 <meta name="description" content="GASTROCOIN: gastronomía internacional e innovación blockchain. Fundador: Chef Ricardo Rodríguez.">
 <title>GASTROCOIN | Gastronomía e Innovación</title>
 <style>
@@ -14,11 +12,11 @@
 body{margin:0;background:radial-gradient(ellipse at 50% -15%,#123b79 0%,#071633 38%,#030817 78%);color:#f2f8ff;font:16px/1.75 Arial,sans-serif;overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 12% 30%,rgba(0,153,255,.13),transparent 28%),radial-gradient(circle at 90% 65%,rgba(0,225,255,.09),transparent 25%)}
 a{color:var(--cyan)}header{position:sticky;top:0;z-index:20;background:rgba(3,10,28,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);box-shadow:0 8px 35px rgba(0,0,0,.25);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px}
-.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:900;letter-spacing:3px;color:#f4c65e;text-decoration:none;text-shadow:0 0 18px rgba(244,198,94,.35)}.logo img{width:48px;height:48px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 0 8px rgba(244,190,65,.35))}.coin{width:132px;height:132px;border:0;border-radius:50%;display:block;margin:auto;background:url("assets/gastrocoin-logo.svg?v=20261206c") center/cover no-repeat;box-shadow:0 0 28px rgba(244,190,65,.38)}
+.logo{font-size:23px;font-weight:900;letter-spacing:3px;color:var(--cyan);text-decoration:none;text-shadow:0 0 22px rgba(25,186,255,.5)}.coin{width:132px;height:132px;border:2px solid #9cefff;border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle at 35% 25%,#b8f8ff,#168bff 48%,#06316d 85%);color:#fff;font:bold 76px Georgia;box-shadow:0 0 24px #168bff,0 0 65px rgba(0,210,255,.42),inset 0 0 25px rgba(255,255,255,.32)}
 nav{display:flex;flex-wrap:wrap;gap:15px}nav a{text-decoration:none;font-size:13px;color:#d9edff;transition:color .2s}nav a:hover{color:var(--cyan);text-shadow:0 0 12px var(--electric)}
 .menu{display:none;background:rgba(14,91,170,.25);color:var(--cyan);border:1px solid var(--blue);border-radius:8px;padding:8px 12px}
 .hero{text-align:center;padding:100px 20px 95px;background:radial-gradient(ellipse at center,rgba(15,111,214,.48),rgba(5,24,58,.62) 48%,transparent 78%);position:relative;overflow:hidden}
-.coin{width:132px;height:132px;border:0;border-radius:50%;display:block;margin:auto;background:url("assets/gastrocoin-logo.svg?v=20261206c") center/cover no-repeat;box-shadow:0 0 28px rgba(244,190,65,.38)}
+.coin{width:132px;height:132px;border:2px solid #9cefff;border-radius:50%;display:grid;place-items:center;margin:auto;background:radial-gradient(circle at 35% 25%,#b8f8ff,#168bff 48%,#06316d 85%);color:#fff;font:bold 76px Georgia;box-shadow:0 0 24px #168bff,0 0 65px rgba(0,210,255,.42),inset 0 0 25px rgba(255,255,255,.32)}
 .eyebrow{color:var(--cyan);letter-spacing:3px;font-size:12px;font-weight:bold;text-shadow:0 0 15px rgba(25,186,255,.4)}
 h1{font-size:clamp(38px,8vw,76px);letter-spacing:5px;color:#f0fbff;line-height:1.1;text-shadow:0 0 28px rgba(25,186,255,.45)}h2{font-size:clamp(26px,4vw,39px);color:#eaf8ff;line-height:1.2;text-shadow:0 0 20px rgba(22,139,255,.2)}h3{color:var(--cyan)}
 .hero p{max-width:760px;margin:20px auto;color:#d5e9ff;font-size:19px}.founder-name{color:#f0fbff;font-size:21px;font-weight:bold;text-shadow:0 0 18px rgba(25,186,255,.35)}.founder-role{color:var(--cyan);letter-spacing:3px;font-size:12px}
@@ -45,7 +43,7 @@ footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px sol
 </head>
 <body>
 <header>
-<a class="logo" href="#inicio"><img src="assets/gastrocoin-logo.svg?v=20261206c" alt="Moneda dorada GASTROCOIN">GASTROCOIN</a>
+<a class="logo" href="#inicio">GASTROCOIN</a>
 <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰ MENÚ</button>
 <nav id="nav">
 <a href="#vision">Proyecto</a>
@@ -60,7 +58,7 @@ footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px sol
 
 <main>
 <section class="hero" id="inicio">
-<div class="coin" role="img" aria-label="Moneda dorada GASTROCOIN"></div>
+<div class="coin">G</div>
 <div class="eyebrow">GASTRONOMÍA · TECNOLOGÍA · INNOVACIÓN</div>
 <h1>GASTROCOIN</h1>
 <p>Una visión que nace de la pasión por la cocina y busca conectar la gastronomía internacional con las oportunidades de la innovación tecnológica.</p>
@@ -201,7 +199,7 @@ footer{text-align:center;padding:42px 15px;color:var(--muted);border-top:1px sol
 </main>
 
 <footer>
-<div class="logo"><img src="assets/gastrocoin-logo.svg?v=20261206c" alt="Moneda dorada GASTROCOIN">GASTROCOIN</div>
+<div class="logo">GASTROCOIN</div>
 <p>El sabor de la innovación. El futuro de la gastronomía.</p>
 <p>Fundador y Director General: Chef Ricardo Rodríguez</p>
 <p class="small">© 2026 GASTROCOIN · Proyecto en desarrollo</p>

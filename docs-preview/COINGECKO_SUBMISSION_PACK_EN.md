@@ -27,6 +27,7 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 - Public source repository: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-
 - Preview documentation index: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/INDICE.md
 - Technical fact sheet: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/docs/FICHA_OFICIAL.md
+- Ecosystem relationship (GASTROCOIN token + GASTRO WALLET prototype): https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/docs/ECOSISTEMA_GASTROCOIN_GASTRO_WALLET.md
 - Tokenomics disclosure: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/docs/tokenomics/TOKENOMICS.md
 - Amoy explorer record (TESTNET ONLY): https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a
 - Contract source: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/contracts/GastroCoin.sol
@@ -45,12 +46,16 @@ A gastronomy-focused digital-asset initiative exploring blockchain technology. I
 | Chain ID | 80002 |
 | Recorded testnet address | 0xf876969b2cA284b7185e656A62b03ad27fDd235a |
 | Production/mainnet contract | Not confirmed |
-| Deployed instance name/symbol/decimals/totalSupply | Must be read directly from the deployed contract before external submission |
+| Deployed instance name | GASTROCOIN — historical read-only RPC result (11 Nov 2026) |
+| Deployed instance symbol | GASTROCOIN — historical read-only RPC result (11–12 Nov 2026) |
+| Deployed instance decimals | 18 — historical read-only RPC result (12 Nov 2026) |
+| Deployed instance totalSupply | 1,000,000,000 GASTROCOIN — historical read-only RPC result (11–12 Nov 2026) |
+| Deployment transaction / block | `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142` / 52604152 |
 | Circulating supply | Not established |
 | Active trading market | Not established |
 | Independent security audit | Not evidenced |
 
-**Critical:** the current Solidity source has name and symbol set to GASTROCOIN, but source changes do not alter the immutable name/symbol stored in an already deployed ERC-20 contract. Do not enter source-code values as deployed-contract facts until the exact Amoy instance getters have been read and recorded.
+**Evidence note:** historical read-only RPC records from 11–12 November 2026 report the deployed Amoy getters as name=GASTROCOIN, symbol=GASTROCOIN, decimals=18 and totalSupply=1,000,000,000. The source file cannot change an already deployed contract. Repeat the read and save dated evidence before external submission.
 
 ## 5. Tokenomics disclosure
 
@@ -118,7 +123,7 @@ Do not submit unconfirmed social accounts or invented contact details. CoinGecko
 
 Do not submit until the following are resolved or CoinGecko Support has explicitly clarified the applicable requirement:
 
-- [ ] Read name(), symbol(), decimals() and totalSupply() from the exact deployed Amoy contract and save dated evidence.
+- [x] Historical read-only RPC getter results recorded for the exact Amoy address; repeat the read and save fresh dated evidence before external submission.
 - [ ] Reconcile deployment metadata and source-verification artifact with the deployed bytecode/compiler settings.
 - [ ] Confirm the official website loads reliably and its links, project purpose, team/contact and social profiles are complete.
 - [ ] Confirm ownership and website linkage of official social accounts.

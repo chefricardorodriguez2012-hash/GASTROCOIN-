@@ -1,37 +1,29 @@
 # GASTROCOIN
 ## PRESENTACIÓN INSTITUCIONAL
 
-**Año:** 2026
-**Proyección:** Internacional
+**Año:** 2026  
+**Proyección:** Internacional  
 **Sector:** Gastronomía, comercio y tecnología blockchain.
 
 ---
 
 ## 1. QUIÉNES SOMOS
 
-GASTROCOIN es un proyecto tecnológico que busca
-integrar gastronomía, comercio y tecnología
-blockchain mediante un ecosistema digital.
+GASTROCOIN es un proyecto tecnológico en desarrollo que explora cómo conectar gastronomía, comercio y tecnología blockchain mediante futuras herramientas digitales.
 
-Nuestra visión es conectar establecimientos,
-profesionales gastronómicos, consumidores
-y empresas en diferentes mercados.
+Nuestra visión es conectar establecimientos, profesionales gastronómicos, consumidores y empresas en diferentes mercados, sujeto a validación técnica, comercial y legal.
 
 ## 2. FUNDADOR
 
-**Ricardo Rodríguez**
+**Chef Ricardo Rodríguez**
 
 Fundador y director general de GASTROCOIN.
 
-Responsable de impulsar la visión estratégica,
-el desarrollo empresarial y la proyección
-internacional del proyecto.
+Responsable de impulsar la visión estratégica, el desarrollo empresarial y la proyección internacional del proyecto.
 
 ## 3. NUESTRA PROPUESTA
 
-Desarrollar herramientas y oportunidades
-que permitan conectar el sector gastronómico
-con las posibilidades de la economía digital.
+Investigar y desarrollar herramientas y oportunidades que permitan conectar el sector gastronómico con las posibilidades de la economía digital.
 
 ## 4. NUESTROS PILARES
 
@@ -43,26 +35,22 @@ con las posibilidades de la economía digital.
 
 ## 5. EL TOKEN GASTROCOIN
 
-GASTROCOIN es un token desarrollado bajo
-el estándar ERC-20.
+GASTROCOIN es un token ERC-20 desplegado en Polygon Amoy testnet.
 
-Características previstas:
-- Suministro fijo de 1.000 millones de tokens.
-- Desarrollo inicial sobre Polygon Amoy.
-- Contratos inteligentes sujetos a pruebas
-  y revisión de seguridad.
-- Investigación de utilidades dentro
-  del futuro ecosistema.
+Datos comprobados en cadena:
+- Nombre: GASTROCOIN.
+- Símbolo: GASTROCOIN.
+- Suministro total/máximo: 1.000.000.000 GASTROCOIN.
+- Decimales: 18.
+- Red: Polygon Amoy testnet.
+- Chain ID: 80002.
+- Contrato de pruebas: 0xf876969b2cA284b7185e656A62b03ad27fDd235a.
 
-Polygon Amoy es una red de pruebas.
-El proyecto no declara un lanzamiento
-comercial en la red principal.
+Polygon Amoy es una red de pruebas. No existe en esta ficha un contrato Polygon Mainnet confirmado ni se declara lanzamiento comercial, liquidez, mercado o listado.
 
 ## 6. OPORTUNIDADES DE DESARROLLO
 
-GASTROCOIN busca explorar oportunidades
-de colaboración con:
-
+GASTROCOIN busca explorar oportunidades de colaboración con:
 - Restaurantes.
 - Pizzerías.
 - Comercios gastronómicos.
@@ -72,9 +60,7 @@ de colaboración con:
 
 ## 7. COMPROMISO
 
-Nuestro compromiso es desarrollar
-el proyecto sobre principios de:
-
+Nuestro compromiso es desarrollar el proyecto sobre principios de:
 - Transparencia.
 - Seguridad.
 - Innovación.
@@ -84,36 +70,23 @@ el proyecto sobre principios de:
 
 ## 8. PROYECCIÓN INTERNACIONAL
 
-La estrategia contempla avanzar
-progresivamente desde la consolidación
-tecnológica hasta la validación comercial,
-el cumplimiento legal y la expansión
-a nuevos mercados.
+La estrategia contempla avanzar progresivamente desde la consolidación tecnológica hasta la validación comercial, el cumplimiento legal y la expansión a nuevos mercados.
 
 ## 9. INVITACIÓN
 
-Invitamos a restaurantes, empresas,
-profesionales y posibles aliados
-a conocer GASTROCOIN y explorar
-oportunidades de colaboración.
+Invitamos a restaurantes, empresas, profesionales y posibles aliados a conocer GASTROCOIN y explorar oportunidades de colaboración.
 
 ## 10. CONTACTO INSTITUCIONAL
 
-Proyecto: GASTROCOIN
-
-Fundador: Ricardo Rodríguez
-
-Sitio web:
-https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
-
-Repositorio:
-https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-
+Proyecto: GASTROCOIN  
+Fundador: Chef Ricardo Rodríguez  
+Sitio web: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/  
+Repositorio: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-
 
 ---
 
-GASTROCOIN
-El sabor de la innovación,
-el futuro de la economía digital.
+GASTROCOIN  
+El sabor de la innovación, el futuro de la economía digital.
 
-Documento institucional en desarrollo.
+Documento institucional en desarrollo.  
 2026.

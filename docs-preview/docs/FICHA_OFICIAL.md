@@ -1,36 +1,31 @@
-# FICHA OFICIAL - GASTROCOIN
+# FICHA OFICIAL — GASTROCOIN
 
-Nombre: GASTROCOIN
-Ticker: GASTRO (por confirmar)
-Categoría: Proyecto de activo digital
-Fundador: Ricardo Rodríguez
-Sitio web:
-https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
+Nombre on-chain: GASTROCOIN  
+Símbolo on-chain: GASTROCOIN  
+Estándar: ERC-20  
+Decimales: 18  
+Suministro total/máximo: 1.000.000.000 GASTROCOIN
 
-Suministro máximo previsto:
-1.000.000.000 tokens.
+Fundador: Chef Ricardo Rodríguez  
+Sitio web: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 
-Blockchain de prototipo:
-Polygon Amoy.
+## Red y contrato comprobados
 
-Contrato de producción:
-PENDIENTE DE VERIFICACIÓN.
+Red: Polygon Amoy TESTNET  
+Chain ID: 80002  
+Contrato de pruebas: 0xf876969b2cA284b7185e656A62b03ad27fDd235a  
+Explorador: https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a  
+Verificación Sourcify: coincidencia exacta de creación y runtime.
 
-Contrato de testnet:
-PENDIENTE DE CONFIRMAR.
+## Estado de producción y mercado
 
-Dirección oficial de tesorería:
-PENDIENTE DE VERIFICACIÓN.
+Contrato Polygon Mainnet: pendiente; no hay dirección de producción confirmada en esta ficha.  
+Mercado/exchange: no confirmado.  
+Estado de listado: no listado ni aprobado por CoinGecko según la evidencia disponible.  
+Auditoría independiente: no realizada.
 
-Estado de mercado:
-No declarar disponibilidad comercial sin evidencia.
+## Descripción
 
-Descripción:
-GASTROCOIN es un proyecto que busca desarrollar
-un ecosistema digital vinculado al sector gastronómico,
-con documentación pública y tecnología blockchain.
+GASTROCOIN es un proyecto en desarrollo que explora la conexión entre gastronomía, emprendimiento y tecnología blockchain. Sus futuras aplicaciones están sujetas a validación técnica, comercial y legal.
 
-IMPORTANTE:
-Los datos de red, contrato, suministro y distribución
-deben contrastarse con el contrato desplegado antes
-de presentar una solicitud de listado.
+**Advertencia:** Polygon Amoy es una red de pruebas. Los tokens y POL de prueba no tienen valor monetario. El contrato de Amoy no debe presentarse como contrato de producción.

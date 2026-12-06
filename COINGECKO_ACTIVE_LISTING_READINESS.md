@@ -1,94 +1,86 @@
-# GASTROCOIN — CoinGecko Active Listing Readiness
+# GASTROCOIN — CoinGecko Listing Readiness
 
 **Project:** GASTROCOIN  
 **Token name:** GASTROCOIN  
 **Ticker/symbol:** GASTROCOIN  
-**Project lead:** Ricardo Rodríguez  
+**Project lead:** Chef Ricardo Rodríguez  
 **Current verified deployment:** Polygon Amoy testnet (chain ID 80002)  
 **Current contract:** 0xf876969b2cA284b7185e656A62b03ad27fDd235a  
 **Total supply:** 1,000,000,000 GASTROCOIN  
 **Decimals:** 18  
-**Deployment block:** 52604152  
-**Source verification:** The user reports exact source-code verification on Polygon Amoy.
+**Sourcify:** exact_match for creation and runtime bytecode (verified 2026-11-11).
 
-> IMPORTANT: This is a testnet deployment. It is not a Polygon Mainnet token and must not be represented as a live, publicly tradable asset. Do not submit this Amoy contract as though it were the production/mainnet contract.
+> IMPORTANT: This is a testnet deployment. It is not a Polygon Mainnet token and must not be represented as a live, publicly tradable asset.
 
 ## Active Listing status
 
 **Status: NOT READY TO SUBMIT as an Active Listing.**
 
-CoinGecko's published prerequisite is that the asset must be actively tradable on at least one exchange tracked by CoinGecko. A testnet deployment, a token contract alone, or a self-created pool on an unsupported venue does not satisfy this prerequisite.
+An Active Listing requires real, verifiable trading activity on a supported exchange tracked by CoinGecko. GASTROCOIN has no confirmed production/Mainnet deployment, exchange, trading pair or active market in this evidence set.
 
-## Work required before an Active Listing application
+## Preview Listing status
+
+**Status: DO NOT SUBMIT YET.**
+
+CoinGecko's current Preview Listing guide says the project must provide a clear TGE date and time backed by verifiable official announcements. The guide also describes a “Yet to be Confirmed” form option, but this does not remove the eligibility requirement stated in the same guide. No approved public TGE date/time or announcement is available in this project dossier.
+
+A placeholder exchange may be used in the form when none is confirmed, according to CoinGecko's guide; it must never be described publicly as a real exchange agreement, partnership, listing or market.
+
+Official guide: https://support.coingecko.com/articles/8781880141-how-to-preview-list-tokens-on-coingecko
+
+## Work required before any listing application
 
 1. **Production deployment**
    - Decide and document the production network.
    - Review and test the production contract.
-   - Deploy the production token to the selected mainnet.
-   - Verify the exact source code on the relevant mainnet block explorer.
+   - Deploy only after explicit owner approval.
+   - Verify the exact source code on the relevant Mainnet explorer.
    - Publish the production contract address, chain, decimals, total supply and holder/distribution information.
    - Keep the existing Polygon Amoy contract clearly labelled as testnet; do not silently replace or misrepresent it.
 
 2. **Official project presence**
-   - Publish a project-owned, working website with the token purpose, project description, team/contact details, tokenomics, risks, contract address, network, explorer, and official social links.
-   - Publish a whitepaper or technical paper consistent with the deployed contract.
-   - Publish a high-resolution token logo and consistent project identity.
+   - Maintain a project-owned working website with token purpose, project description, team/contact details, tokenomics, risks, contract address, network, explorer and official social links.
+   - Publish technical documentation consistent with the deployed contract.
+   - Publish a high-resolution approved token logo and consistent project identity.
    - Ensure all public links work and agree with each other.
 
 3. **Transparent tokenomics**
    - Disclose total supply and circulating supply separately.
    - Explain allocations, vesting, locked balances, treasury/team holdings and any liquidity allocation.
-   - Do not claim a circulating supply or market capitalization without verifiable evidence.
+   - Clearly label proposals that are not implemented or evidenced on-chain.
+   - Do not claim circulating supply or market capitalization without verifiable evidence.
 
-4. **Real, supported trading market**
-   - Select a legitimate exchange/DEX market that CoinGecko already tracks.
+4. **Real, supported trading market for Active Listing**
+   - Select a legitimate exchange/DEX market tracked by CoinGecko.
    - Confirm the production token is supported by that market and the correct chain.
-   - Establish genuine liquidity and organic trading; do not fabricate volume, wash-trade, or imply guaranteed price/returns.
+   - Establish genuine liquidity and organic trading; do not fabricate volume or imply guaranteed returns.
    - Record the exact market/pair URL and verify live trades and liquidity.
-   - Check the venue against CoinGecko's supported Exchanges list before applying.
 
 5. **Ownership verification**
    - Link the official social account from the official project website.
-   - Publish a public verification post from that official account stating that GASTROCOIN is submitting an Active Listing request.
-   - Include the GeckoTerminal URL if the production market is indexed there.
+   - Publish a public verification post from that account only after the owner approves the exact text.
    - Save the public post URL.
    - After CoinGecko issues a request ID, reply to the original post with that exact ID.
 
 6. **CoinGecko application**
-   - Sign in to CoinGecko's Partners Platform.
-   - Open Request & Listing → New Request → New Coin/Token Listing → Active Listing.
-   - Complete every required field using production/mainnet details and real market data.
-   - Attach the logo and provide the website, whitepaper, explorer, official social links, market/pair URL, circulating-supply explanation and public verification post.
-   - Submit once, save the confirmation email and request ID, and monitor the application in the dashboard.
+   - Use the official Partners Platform.
+   - Select the correct request type (Preview or Active) based on the actual project status.
+   - Complete every required field using verifiable information.
+   - Never enter the Amoy contract as a Mainnet/production contract.
+   - Do not select paid services without explicit owner approval.
+   - Save the confirmation email and request ID if a request is eventually submitted.
 
-## Draft project description (review before publication)
+## Draft project description
 
-GASTROCOIN is a digital token project led by Ricardo Rodríguez. The project is preparing its production deployment, public documentation and transparent market infrastructure. Official contract, network, supply, distribution and market details will be published through the project's official channels and verified block explorer. This description makes no claim of exchange listing, guaranteed liquidity, investment return or CoinGecko approval.
-
-## Application checklist
-
-- [ ] Production network selected and disclosed
-- [ ] Production contract deployed
-- [ ] Production source code verified
-- [ ] Official project-owned website online
-- [ ] Whitepaper/technical paper published
-- [ ] Logo published
-- [ ] Official social accounts linked from website
-- [ ] Tokenomics and circulating supply disclosed
-- [ ] Genuine liquidity established
-- [ ] Active trading on a CoinGecko-tracked exchange verified
-- [ ] Market/pair URL recorded
-- [ ] Public ownership-verification post published
-- [ ] CoinGecko Active Listing form submitted
-- [ ] Request ID received and added as a reply to the verification post
+GASTROCOIN is a digital token project led by Chef Ricardo Rodríguez. The project is developing its public documentation and exploring connections between gastronomy, entrepreneurship and blockchain technology. This description makes no claim of exchange listing, guaranteed liquidity, investment return or CoinGecko approval.
 
 ## Official CoinGecko references
 
-- Listing prerequisites and application: https://support.coingecko.com/articles/9489827481-how-to-list-a-new-cryptocurrency-on-coingecko
+- Preview Listing requirements: https://support.coingecko.com/articles/8781880141-how-to-preview-list-tokens-on-coingecko
 - Listing methodology: https://www.coingecko.com/en/methodology
 - Reasons a token may not be listed: https://support.coingecko.com/articles/5547344066-why-is-my-token-not-listed-on-coingecko
-- Public verification post instructions: https://support.coingecko.com/articles/9242117189-verification-guide-for-listing-update-requests-on-coingecko
+- Public verification post instructions: https://support.coingecko.com/articles/9242117189-verification-guide-for-listing-update-requests-on-Coingecko
 - Supported exchanges: https://www.coingecko.com/en/exchanges
 - Official request form: https://partner.coingecko.com/request-form/new
 
-**Important:** CoinGecko listing review is discretionary. Meeting the published prerequisites does not guarantee approval. Do not pay anyone who promises a guaranteed listing.
+CoinGecko review is discretionary. Meeting published prerequisites does not guarantee approval. Do not pay anyone who promises a guaranteed listing.

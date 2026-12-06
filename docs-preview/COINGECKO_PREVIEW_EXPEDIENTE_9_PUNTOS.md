@@ -27,7 +27,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 
 ## 3. Ficha técnica y consistencia del contrato
 - Nombre: GASTROCOIN.
-- Símbolo: GASTRO según el código Solidity actualmente publicado en este repositorio (ERC20 constructor con nombre GASTROCOIN y símbolo GASTRO). No declarar GASTROCOIN como ticker hasta consultar directamente symbol() en el contrato desplegado.
+- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. El contrato ya desplegado en Amoy conserva el símbolo original con el que fue creado; su valor efectivo sigue pendiente de lectura directa de symbol(). No confundir el símbolo de la fuente actual con el de la instancia desplegada.
 - Estándar: ERC-20.
 - Red documentada: Polygon Amoy testnet.
 - Chain ID: 80002.

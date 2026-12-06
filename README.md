@@ -1,51 +1,42 @@
-# GASTROCOIN — testnet starter v0.1
+# GASTROCOIN — contrato ERC-20 de pruebas
 
-This is a **testnet-only prototype**, not a launched cryptocurrency, investment, audited contract, or legal approval.
+GASTROCOIN es un proyecto en desarrollo. El contrato documentado aquí está desplegado exclusivamente en **Polygon Amoy testnet**; no es un activo de Polygon Mainnet ni un mercado activo.
 
-## Contract behavior
+## Datos comprobados del contrato
 
-- Name: GASTROCOIN
-- Symbol: GASTRO
-- Decimals: 18
-- Fixed supply: 1,000,000,000 GASTRO
-- Initial supply is minted once to the deployer/initial holder.
-- No mint function, no transfer tax, no pause/admin controls.
-- This prototype does NOT implement the proposed treasury/reward allocations yet.
+- Nombre on-chain: `GASTROCOIN`
+- Símbolo on-chain: `GASTROCOIN`
+- Estándar: ERC-20
+- Decimales: 18
+- Suministro total/máximo: 1.000.000.000 GASTROCOIN
+- Red: Polygon Amoy, chain ID `80002`
+- Contrato de pruebas: `0xf876969b2cA284b7185e656A62b03ad27fDd235a`
+- [Consultar contrato en PolygonScan Amoy](https://amoy.polygonscan.com/address/0xf876969b2cA284b7185e656A62b03ad27fDd235a)
+- [Consultar verificación exacta en Sourcify](https://sourcify.dev/server/v2/contract/80002/0xf876969b2cA284b7185e656A62b03ad27fDd235a)
 
-## Requirements
+Sourcify informa coincidencia exacta de bytecode de creación y runtime para la dirección anterior. La fuente correspondiente y sus parámetros de compilación están archivados en este repositorio.
 
-Node.js 20+ and npm. Use a separate test wallet with no real funds.
+## Comportamiento del contrato verificado
 
-## Install and test
+- El constructor crea el suministro fijo de 1.000.000.000 GASTROCOIN y lo asigna al titular inicial indicado en el despliegue.
+- No existe una función adicional de emisión.
+- No aplica impuesto de transferencia.
+- Este contrato no implementa por sí mismo la distribución propuesta de tesorería, recompensas, liquidez o vesting.
+- Las propuestas de tokenomics no deben presentarse como asignaciones ejecutadas ni como saldos bloqueados.
 
-```bash
-npm install
-npm test
-npm run compile
-```
+## Estado y advertencias
 
-## Configure Polygon Amoy
+- **Solo testnet:** los tokens y POL de Polygon Amoy son activos de prueba y no tienen valor monetario.
+- No existe aquí un contrato Polygon Mainnet confirmado.
+- No se afirma que GASTROCOIN esté listado, tenga liquidez, cotice o esté disponible para inversión.
+- El contrato no cuenta con auditoría independiente profesional.
+- No desplegar, firmar ni transmitir transacciones sin autorización expresa del propietario.
+- Antes de cualquier lanzamiento, custodia, venta pública o despliegue Mainnet se requiere revisión legal/tributaria aplicable y auditoría independiente del contrato.
 
-Amoy chain ID: `80002`. Native test gas token: POL.
-Explorer: https://amoy.polygonscan.com/
+## Proyecto
 
-1. Create a NEW test wallet. Do not use a wallet holding real assets.
-2. Copy `.env.example` to `.env`.
-3. Put the test wallet private key only in your local `.env`.
-4. Obtain test POL from a reputable Amoy faucet. Test POL has no monetary value.
-5. Deploy:
+Fundador: Chef Ricardo Rodríguez  
+Web: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/  
+X: https://x.com/Gastrocoin12
 
-```bash
-npm run deploy:amoy
-```
-
-6. Save the contract address and transaction hash. Verify the address on the Amoy explorer.
-
-## Safety
-
-- Never paste a seed phrase or private key into ChatGPT, websites, chats, or screenshots.
-- Never fund this test wallet with real money.
-- Do not deploy this prototype to Polygon mainnet.
-- The source has not been independently audited.
-- The token allocation plan is not enforced by this contract. All tokens initially belong to the deployer; any distribution must be separately approved, documented, and tested.
-- Before any public sale, custody, exchange listing, or mainnet launch, obtain Colombian legal/tax advice and an independent smart-contract audit.
+GASTROCOIN explora conexiones entre gastronomía, emprendimiento y tecnología blockchain. Sus futuras aplicaciones están sujetas a validación técnica, comercial y legal.

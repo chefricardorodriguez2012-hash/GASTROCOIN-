@@ -237,7 +237,7 @@ function crearTarjetas(id,platos){
  const cont=document.getElementById(id);
  cont.innerHTML=platos.map(p=>`
  <article class="card">
- <img class="food-image ${p[0] === "Arepa reina pepiada" ? "reina-pepiada" : ""}" loading="lazy" src="${p[3]}" alt="${p[0]} venezolana, fotografía del plato completo" onerror="this.alt='Fotografía no disponible: ${p[0]}';this.style.display='none'">
+ <img class="food-image ${p[0] === "Arepa reina pepiada" ? "reina-pepiada" : ""}" loading="lazy" src="${p[3]}" alt="${p[0]}" onerror="this.alt='Fotografía no disponible: ${p[0]}';this.style.display='none'">
  <div class="card-body">
  <span class="tag">${p[1]}</span>
  <h3>${p[0]}</h3>

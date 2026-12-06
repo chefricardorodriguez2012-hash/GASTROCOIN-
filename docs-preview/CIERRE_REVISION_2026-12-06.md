@@ -2,7 +2,7 @@
 
 **Fecha de revisión:** 6 de diciembre de 2026  
 **Commit inicial de revisión:** `bbdec66d06345333651feaff98a6dd2a42042b73`  
-**Evidencia RPC actual:** 6-dic-2026 07:46:55 UTC · bloque 54720390  
+**Evidencia RPC actual:** 6-dic-2026 07:54:26 UTC · bloque 54720841  
 **Estado:** consulta RPC, verificación Sourcify, conciliación de balances y comprobaciones HTTP de web/redes completadas; queda pendiente respuesta de CoinGecko y validación independiente de titularidad social.  
 **Regla operativa:** sin transacciones, firmas, despliegues on-chain, transferencias ni interacciones de escritura en Polygon Amoy durante diciembre de 2026.
 
@@ -10,8 +10,8 @@ Este documento diferencia evidencia actual y verificaciones externas pendientes.
 
 ## 1. Consultas actuales del contrato Polygon Amoy
 
-**Consulta de solo lectura ejecutada desde Termux:** 6-dic-2026 07:44:30–07:46:55 UTC.  
-**Bloque de lectura:** 54720390.
+**Consulta de solo lectura ejecutada desde Termux:** 6-dic-2026 07:44:30–07:54:26 UTC.  
+**Bloque de lectura:** 54720841.
 
 - Red: Polygon Amoy testnet; `eth_chainId = 0x13882 = 80002`.
 - Contrato: `0xf876969b2cA284b7185e656A62b03ad27fDd235a`.
@@ -29,13 +29,13 @@ El archivo `GASTROCOIN-verificacion.json` fue corregido el 6-dic para usar `GAST
 
 ## 2. Conciliación de saldos y distribución
 
-Se consultaron los eventos `Transfer` desde el bloque de despliegue 52604152 hasta el bloque 54720292. Se encontraron tres eventos:
+Se consultaron los eventos `Transfer` desde el bloque de despliegue 52604152 hasta el bloque 54720841. Una consulta incremental desde el bloque 54720293 hasta 54720841 encontró cero eventos adicionales. Se encontraron tres eventos:
 
 1. Bloque 52604152, tx de despliegue: emisión de 1.000.000.000 desde la dirección cero al receptor inicial `0xda52fd5e7fef7b8d410da117c6bd5ba0b15f9ef4`.
 2. Bloque 52612119, tx `0x6b3da38956ed38859b640ae6474892dd4c2b1140cac6dd9e933f5ea8441ae2f5`: transferencia de 1 GASTROCOIN desde el receptor inicial a `0xb97403fcc539c6524c0bf922f507932640800417`.
 3. Bloque 54594429, tx `0x05f977c38a4c8daad16f77990851318a183e26f56621c3bf0cd1eeac605b0c40`: transferencia de 999.999.999 GASTROCOIN desde el receptor inicial a `0x6707c8b20432e05f4fb5e272e295dc2cbee31b4d`.
 
-Balances consultados directamente con `balanceOf` en bloque 54720390:
+Balances consultados directamente con `balanceOf` en bloque 54720841:
 
 | Dirección | Saldo | Porcentaje del suministro |
 |---|---:|---:|
@@ -98,11 +98,14 @@ El mensaje anterior está preparado, pero no enviado. No se ha iniciado sesión 
 
 ## 5. Página publicada y despliegue
 
-El despliegue del commit `c380555b5098246303d9ca6d630f7f05dd6d0d7c` terminó con éxito (Pages run `47624173367`). La actualización de la web con evidencia RPC y balances se realizará en este mismo ciclo y se comprobará con el siguiente workflow.
+El commit de contenido actualizado `000bbab592fd992f9c7be771dec53df34cfc9cc8` terminó con éxito en los workflows de contract tests, static Pages y pages build/deployment. La web se comprobó después del despliegue y muestra el nuevo estado RPC y los saldos conciliados.
 
-La web publicada fue consultada directamente desde Termux y respondió HTTP 200; título, secciones principales y fotografía del fundador fueron verificadas por contenido/estado HTTP. No se dispuso de captura visual de navegador, por lo que no se afirma inspección pixel a pixel.
+La web publicada fue consultada directamente desde Termux el 6-dic-2026 07:55:07 UTC y respondió HTTP 200 (35.215 bytes). Se confirmó que aparecen el bloque RPC 54720841, los dos saldos actuales, el enlace Sourcify y las secciones tokenomics, GASTRO WALLET y redes; se comprobó que ya no aparece el aviso antiguo de discrepancia. La fotografía del fundador responde HTTP 200. No se dispuso de captura visual de navegador, por lo que no se afirma inspección pixel a pixel.
 
-Enlace: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
+Enlaces: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/  
+Contract tests: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47625129605  
+Deploy static content: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47625129546  
+Pages build/deployment: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47625128480
 
 ## 6. Cambios documentales guardados en esta revisión
 

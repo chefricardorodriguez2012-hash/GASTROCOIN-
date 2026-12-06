@@ -145,3 +145,23 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 - Formulario completado una sola vez y copia del correo de confirmación.
 
 **Criterio de salida:** “listo para presentar” solo cuando no existan contradicciones entre web, repositorio, contrato y formulario, y estén disponibles los enlaces verificables exigidos para el tipo de Preview Listing. La preparación documental por sí sola no significa elegibilidad ni aprobación.
+
+
+## 12. Evidencia de pruebas automatizadas (6-dic-2026)
+
+La ejecución de GitHub Actions asociada al commit `abe07088542bc2a3da7631c48bc69597c5fd6dc3` terminó con resultado **success**.
+
+- Workflow: Contract tests.
+- Instalación de dependencias (`npm ci`): completada correctamente.
+- Pruebas automatizadas (`npm test`): completadas correctamente.
+- Compilación (`npm run compile`): completada correctamente.
+- Ejecución: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/actions/runs/47621825239
+- Commit revisado: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/commit/abe07088542bc2a3da7631c48bc69597c5fd6dc3
+
+**Alcance:** esta evidencia acredita que los tests definidos en el repositorio y la compilación configurada pasaron en ese entorno de CI. No equivale a auditoría independiente, verificación del bytecode del contrato ya desplegado, certificación de seguridad ni aprobación de CoinGecko.
+
+## 13. Decisión de presentación responsable
+
+El expediente técnico y editorial puede seguir preparándose durante diciembre sin ejecutar operaciones on-chain. Sin embargo, la solicitud no debe enviarse como si los requisitos críticos estuvieran cerrados mientras sigan pendientes la lectura de los getters del contrato Amoy, la confirmación de canales y contacto oficiales, la conciliación de suministro/circulación y la resolución del requisito de anuncio verificable del TGE indicado en la guía de Preview Listing.
+
+No se anunciará ni publicará una fecha de TGE, exchange, mercado, liquidez, contrato de producción o distribución que no haya sido confirmada por el responsable del proyecto y respaldada por evidencia. La prioridad es entregar información completa, coherente y comprobable, no maximizar la velocidad a costa de credibilidad.

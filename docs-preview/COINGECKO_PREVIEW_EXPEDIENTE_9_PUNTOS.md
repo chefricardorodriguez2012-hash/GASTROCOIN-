@@ -27,7 +27,7 @@ GASTROCOIN es un proyecto de activo digital liderado por Ricardo Rodríguez que 
 
 ## 3. Ficha técnica y consistencia del contrato
 - Nombre: GASTROCOIN.
-- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. El contrato ya desplegado en Amoy conserva el símbolo original con el que fue creado; su valor efectivo sigue pendiente de lectura directa de symbol(). No confundir el símbolo de la fuente actual con el de la instancia desplegada.
+- Símbolo en el código Solidity actual del repositorio: GASTROCOIN. La instancia desplegada fue consultada mediante RPC de solo lectura el 11–12 de noviembre de 2026: name() = GASTROCOIN, symbol() = GASTROCOIN, decimals() = 18 y totalSupply() = 1.000.000.000 × 10^18 unidades base. Transacción de despliegue registrada: `0xe58fb5c42f73f98ae3a76e9ce2bd64842ec69479299215ab74b983c7d29c9142`; bloque 52604152. Repetir la consulta y conservar evidencia fechada antes de presentar.
 - Estándar: ERC-20.
 - Red documentada: Polygon Amoy testnet.
 - Chain ID: 80002.
@@ -49,6 +49,7 @@ La dirección registrada corresponde a Polygon Amoy testnet. Guardar evidencia f
 - Web: https://chefricardorodriguez2012-hash.github.io/GASTROCOIN-/
 - X: https://x.com/Gastrocoin12 — confirmar que la cuenta está enlazada desde la web.
 - Facebook: https://www.facebook.com/gastrocoin — confirmar URL y titularidad.
+- GASTRO WALLET: prototipo complementario; no se ha verificado URL pública de producción. Documentación: https://github.com/chefricardorodriguez2012-hash/GASTROCOIN-/blob/main/docs-preview/docs/ECOSISTEMA_GASTROCOIN_GASTRO_WALLET.md
 - GeckoTerminal: enlace no confirmado.
 - Email institucional: pendiente.
 - Telegram: no informado; no inventar.
@@ -91,9 +92,9 @@ Publicar solo desde una cuenta oficial enlazada desde el sitio. Al presentar en 
 - Tras enviar: guardar correo y Request ID, responder al post de verificación y monitorizar el panel. No duplicar solicitudes.
 
 ## Pendientes maestros antes del envío
-- [ ] Consultar directamente name(), symbol(), decimals() y totalSupply().
+- [x] Consultar históricamente por RPC de solo lectura name(), symbol(), decimals() y totalSupply(); repetir lectura y guardar evidencia actual antes de presentar.
 - [ ] Confirmar contrato y red con evidencia.
-- [ ] Alinear ticker en todos los documentos y la web.
+- [x] Alinear ticker en web y documentación con la lectura histórica de la instancia Amoy.
 - [ ] Revisar enlaces y titularidad de redes.
 - [ ] Confirmar email institucional.
 - [ ] Definir TGE y publicar anuncio verificable con fecha/hora UTC.

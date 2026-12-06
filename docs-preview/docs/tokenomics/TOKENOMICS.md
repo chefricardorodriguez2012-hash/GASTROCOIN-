@@ -1,8 +1,8 @@
 # GASTROCOIN — TOKENOMICS Y ESTADO DE DISTRIBUCIÓN
 
 ## Parámetros técnicos verificados en Polygon Amoy
-**Consulta de solo lectura:** 6 de diciembre de 2026, 07:46:55 UTC.  
-**Bloque de lectura:** 54720390.
+**Consulta de solo lectura:** 6 de diciembre de 2026, 07:54:26 UTC.  
+**Bloque de lectura:** 54720841.
 
 - Nombre ERC-20: GASTROCOIN.
 - Símbolo ERC-20: GASTROCOIN.
@@ -20,7 +20,7 @@ Registro: [Sourcify — contrato en Polygon Amoy](https://sourcify.dev/server/v2
 
 ## Conciliación de eventos y saldos on-chain
 
-Se consultaron los eventos ERC-20 `Transfer` desde el bloque de despliegue 52604152 hasta el bloque 54720292. Se encontraron tres eventos:
+Se consultaron los eventos ERC-20 `Transfer` desde el bloque de despliegue 52604152 hasta el bloque 54720841. Se encontraron tres eventos. Una consulta incremental posterior, desde el bloque 54720293 hasta 54720841, encontró cero eventos adicionales:
 
 | Bloque | Movimiento | Cantidad | Transacción |
 |---:|---|---:|---|
@@ -28,7 +28,7 @@ Se consultaron los eventos ERC-20 `Transfer` desde el bloque de despliegue 52604
 | 52612119 | `0xda52…f9ef4` → `0xb974…00417` | 1 | [Transferencia](https://amoy.polygonscan.com/tx/0x6b3da38956ed38859b640ae6474892dd4c2b1140cac6dd9e933f5ea8441ae2f5) |
 | 54594429 | `0xda52…f9ef4` → `0x6707…31b4d` | 999.999.999 | [Transferencia](https://amoy.polygonscan.com/tx/0x05f977c38a4c8daad16f77990851318a183e26f56621c3bf0cd1eeac605b0c40) |
 
-**Balances consultados directamente con `balanceOf` en el bloque 54720390:**
+**Balances consultados directamente con `balanceOf` en el bloque 54720841:**
 
 | Dirección titular on-chain | Saldo GASTROCOIN | Porcentaje del total |
 |---|---:|---:|

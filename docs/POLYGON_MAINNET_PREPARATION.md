@@ -19,13 +19,21 @@ Estado: PREPARACIÓN; no desplegado. Esta rama no cambia el contrato histórico 
 5. Esta rama no contiene un script de despliegue Mainnet habilitado: el contrato actual acuña el 100% del suministro a un único titular y la distribución de Mainnet aún no ha sido aprobada.
 6. No afirmar que los 999.999.999 tokens están protegidos o en una wallet concreta hasta verificar el balance y el titular directamente en Amoy.
 
+## Procedencia del contrato y compilación
+
+- El archivo actual `contracts/GastroCoin.sol` usa pragma `^0.8.24`, OpenZeppelin ERC20, nombre/símbolo `GASTROCOIN`, 18 decimales y un suministro fijo de 1.000.000.000 acuñado al titular inicial.
+- El artefacto `GASTROCOIN-verificacion.json` del repositorio contiene un bloque de fuentes cuyo constructor también declara `GASTROCOIN` / `GASTROCOIN`, y ajustes `evmVersion: paris` y optimizador desactivado (runs 200).
+- La configuración Hardhat del repositorio usa Solidity `0.8.24`. Aún falta comparar el artefacto bytecode/metadata con el bytecode real del contrato Amoy y con la evidencia del explorador antes de declarar coincidencia exacta. No cambiar parámetros de compilación del contrato histórico basándose solo en recuerdos o documentación antigua.
+- El artefacto de verificación del repositorio no sustituye una verificación independiente del bytecode desplegado.
+
 ## Pendientes antes de un despliegue
 
-- Identificar la dirección titular del contrato Amoy y leer `totalSupply`, `balanceOf`, `name`, `symbol` y `decimals` en chain ID 80002.
+- Identificar la dirección titular real del contrato Amoy y leer `totalSupply`, `balanceOf`, `name`, `symbol` y `decimals` directamente en chain ID 80002.
 - Conciliar el suministro histórico con transferencias y balances actuales.
 - Confirmar dirección de recepción y modelo de custodia con el propietario, sin compartir claves.
 - Aprobar distribución que sume exactamente 1.000.000.000 GASTROCOIN (18 decimales).
-- Ejecutar localmente `npm test` y `npm run compile`; se añadió una primera suite de regresión para metadata, supply fijo, holder inicial, rechazo de dirección cero y transferencias ERC-20. Los resultados aún no se han ejecutado/verificado en este entorno.
+- Ejecutar localmente `npm test` y `npm run compile`. Se añadió una primera suite de regresión para metadata, supply fijo, holder inicial, rechazo de dirección cero y transferencias ERC-20.
+- Se configuró GitHub Actions para ejecutar pruebas y compilación también al hacer push a esta rama. A la última consulta de estado aún no aparecía una ejecución asociada; no marcar las pruebas como aprobadas hasta obtener un resultado verde.
 - Diseñar y probar el contrato final, análisis estático y auditoría externa.
 - Verificar fuente y metadatos del despliegue después de la autorización explícita.
 

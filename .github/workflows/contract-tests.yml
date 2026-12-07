@@ -2,7 +2,9 @@ name: Contract tests
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - "main"
+      - "preparacion/polygon-mainnet-separada-20261207"
   pull_request:
     branches: ["main"]
 
